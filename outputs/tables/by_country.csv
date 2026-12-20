@@ -1,0 +1,75 @@
+country,region,orders,late_rate,avg_delay
+Sri Lanka,South-East Asia,81,0.963,83.7
+Iraq,Eastern Mediterranean,105,0.962,29.5
+Morocco,Eastern Mediterranean,159,0.95,31.2
+Thailand,South-East Asia,56,0.929,58.9
+Syrian Arab Republic,Eastern Mediterranean,167,0.922,15.3
+Congo (Democratic Republic),Africa,193,0.912,67.7
+Viet Nam,Western Pacific,132,0.902,53.9
+Burkina Faso,Africa,77,0.896,56.3
+Uganda,Africa,100,0.88,106.9
+South Sudan,Africa,88,0.875,20.4
+Cambodia,Western Pacific,144,0.868,61.1
+Eritrea,Africa,126,0.865,58.3
+Liberia,Africa,63,0.857,36.8
+Tajikistan,Europe,260,0.854,17.4
+Romania,Europe,149,0.852,37.2
+Kyrgyzstan,Europe,379,0.85,49.7
+Côte d'Ivoire,Africa,170,0.841,28.4
+Sudan,Eastern Mediterranean,187,0.834,45.1
+Western Asia,Multi-country grant,50,0.82,42.3
+Ethiopia,Africa,170,0.818,91.9
+Korea (Democratic Peoples Republic),South-East Asia,167,0.814,64.8
+Bangladesh,South-East Asia,318,0.802,31.0
+Lesotho,Africa,61,0.787,48.8
+Turkmenistan,Europe,237,0.755,36.4
+Guinea-Bissau,Africa,55,0.745,17.3
+Pakistan,Eastern Mediterranean,254,0.744,45.4
+Zimbabwe,Africa,121,0.736,33.7
+Moldova,Europe,308,0.734,31.2
+Nigeria,Africa,206,0.723,41.3
+China,Western Pacific,100,0.72,80.3
+Ghana,Africa,109,0.716,27.7
+Haiti,Americas,147,0.714,7.4
+Uzbekistan,Europe,338,0.71,46.7
+Belarus,Europe,380,0.703,37.2
+Azerbaijan,Europe,203,0.7,7.1
+Burundi,Africa,89,0.652,39.9
+Ukraine,Europe,249,0.651,29.7
+Mozambique,Africa,186,0.645,43.8
+Bhutan,South-East Asia,83,0.639,15.3
+India,South-East Asia,1833,0.634,45.4
+Guatemala,Americas,54,0.63,13.7
+Kenya,Africa,89,0.618,49.3
+Eswatini,Africa,62,0.613,18.1
+Sao Tome and Principe,Africa,54,0.611,15.2
+Russian Federation,Europe,69,0.609,47.5
+Mongolia,Western Pacific,348,0.609,6.7
+Central African Republic,Africa,66,0.576,12.3
+Lao (Peoples Democratic Republic),Western Pacific,109,0.569,-1.1
+Benin,Africa,97,0.567,22.2
+Philippines,Western Pacific,172,0.547,13.9
+Senegal,Africa,85,0.541,63.7
+Afghanistan,Eastern Mediterranean,86,0.523,12.1
+Bosnia and Herzegovina,Europe,71,0.521,24.3
+Rwanda,Africa,89,0.517,16.4
+Georgia,Europe,182,0.484,12.0
+Sierra Leone,Africa,66,0.455,6.2
+Djibouti,Eastern Mediterranean,78,0.436,3.4
+Tanzania (United Republic),Africa,108,0.426,6.1
+Armenia,Europe,283,0.392,10.1
+Not Defined,Multi-country grant,178,0.376,9.7
+Myanmar,South-East Asia,331,0.372,-15.7
+Somalia,Eastern Mediterranean,115,0.339,0.2
+Bolivia (Plurinational State),Americas,55,0.309,9.7
+Kazakhstan,Europe,320,0.306,-10.7
+Indonesia,South-East Asia,252,0.294,7.4
+Nepal,South-East Asia,181,0.287,0.4
+Madagascar,Africa,119,0.261,-45.9
+Malawi,Africa,70,0.257,-18.3
+Egypt,Eastern Mediterranean,97,0.237,1.9
+Timor-Leste,South-East Asia,69,0.203,8.8
+Kosovo,Europe,112,0.152,-73.3
+Gambia,Africa,138,0.072,0.5
+Peru,Americas,75,0.013,-5.5
+Bulgaria,Europe,102,0.0,-0.4

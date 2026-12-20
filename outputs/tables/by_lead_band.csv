@@ -1,0 +1,6 @@
+planned_lead_band,orders,late_rate,avg_delay
+1) under 30 days,890,0.573,25.7
+2) 30-59 days,1243,0.644,40.2
+3) 60-119 days,2740,0.69,47.3
+4) 120-239 days,4856,0.642,28.5
+5) 240+ days,3619,0.577,11.3

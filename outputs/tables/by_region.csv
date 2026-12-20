@@ -1,0 +1,8 @@
+region,orders,late_rate,avg_delay
+Africa,3139,0.662,34.8
+South-East Asia,3371,0.593,33.4
+Eastern Mediterranean,1345,0.718,28.4
+Western Pacific,1042,0.677,28.2
+Europe,3698,0.62,22.8
+Multi-country grant,272,0.522,17.1
+Americas,481,0.468,7.3

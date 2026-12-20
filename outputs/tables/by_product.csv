@@ -1,0 +1,27 @@
+product,orders,late_rate,avg_delay,avg_unit_cost
+Levofloxacin,1094,0.638,25.4,0.059
+Cycloserine,1083,0.627,25.6,0.459
+Pyrazinamide,894,0.695,34.1,0.022
+PAS Sodium,832,0.62,27.2,0.381
+Isoniazid+Rifampicin - FDC,741,0.626,24.2,0.035
+Capreomycin,714,0.648,25.2,4.79
+TB molecular diagnostics,604,0.52,8.4,3607.602
+Ethionamide,601,0.629,24.4,0.087
+Ethambutol,579,0.637,28.8,0.033
+Kanamycin,558,0.652,28.3,2.339
+Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,526,0.679,28.5,0.065
+Moxifloxacin,507,0.617,32.0,1.183
+Isoniazid,457,0.606,21.6,0.018
+TB testing consumables/test kits,453,0.466,14.6,6.954
+Protionamide,432,0.685,34.3,0.136
+TB India PC1 Cat-I Patient Kit,430,0.674,81.9,9.58
+Streptomycin,359,0.685,24.5,0.55
+Ethambutol+Isoniazid+Rifampicin - FDC,277,0.668,30.9,0.05
+TB India PC2 Cat-II Patient Kit,227,0.762,84.3,17.871
+Amikacin,216,0.579,19.4,0.627
+Clofazimine,215,0.591,22.7,1.081
+Isoniazid+Pyrazinamide+Rifampicin - FDC,192,0.547,18.8,0.072
+Linezolid,155,0.606,17.0,4.963
+Dawa-Plus 2.0,148,0.77,35.0,2.476
+TB Cat. I+III Patient Kit A,131,0.687,49.0,20.138
+Ofloxacin,112,0.589,19.1,0.051

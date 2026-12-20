@@ -1,0 +1,1586 @@
+order_id,country,region,product,supplier,order_year,planned_lead_days,delay_days,is_late,predicted_late,prob_late,predicted_delay_days
+69865,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+73185,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,178,-98,0,1.0,0.6490197714779959,20.1
+73735,Kosovo,Europe,Clofazimine,IDA Foundation,2017,268,19,1,0.0,0.3878952716364653,-45.2
+73806,Not Defined,Multi-country grant,Isoniazid,Direct from Mfg,2017,0,57,1,1.0,0.6406989784014041,32.1
+73813,Tajikistan,Europe,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,77,1,1,1.0,0.6618893472005053,44.0
+74420,Mozambique,Africa,Streptomycin,IDA Foundation,2017,241,8,1,1.0,0.638558484250669,20.7
+74506,Mozambique,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IDA Foundation,2017,61,0,0,1.0,0.6751695801701711,47.1
+74866,Benin,Africa,TB molecular diagnostics,Centrale d'Achat des Médicaments Essentiels Génériques (CAMEG),2017,65,0,0,1.0,0.6539766292092913,27.6
+79295,Pakistan,Eastern Mediterranean,Cycloserine,Global Drug Facility (GDF),2017,169,78,1,1.0,0.6550479032687824,21.7
+68581,Fiji,Western Pacific,TB molecular diagnostics,Direct from Mfg,2017,13,0,0,1.0,0.6453059073107166,27.5
+71115,Tajikistan,Europe,Moxifloxacin,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6787568127244682,44.2
+71613,South Sudan,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,111,29,1,1.0,0.6649133344631166,49.4
+71760,Mongolia,Western Pacific,Moxifloxacin,Global Drug Facility (GDF),2017,196,1,1,1.0,0.6213010118598652,19.7
+73113,Armenia,Europe,Pyrazinamide,IDA Foundation,2017,200,-7,0,1.0,0.5296043091133024,20.5
+73779,Not Defined,Multi-country grant,Capreomycin,Direct from Mfg,2017,0,27,1,1.0,0.6436276262571589,44.6
+76633,Kazakhstan,Europe,TB molecular diagnostics,Direct from Mfg,2017,186,-1,0,0.0,0.4925471322537013,13.7
+76728,Morocco,Eastern Mediterranean,Pyrazinamide,IDA Foundation,2018,21,85,1,1.0,0.71150272690437,33.1
+79335,Pakistan,Eastern Mediterranean,Levofloxacin,Global Drug Facility (GDF),2017,143,117,1,1.0,0.6657284205787349,42.8
+69860,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.6562130703393425,30.1
+70130,Indonesia,South-East Asia,Linezolid,IDA Foundation,2017,150,0,0,1.0,0.5935951918106979,30.9
+70451,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,30,0,0,1.0,0.6414641900702064,44.6
+74487,Cambodia,Western Pacific,Isoniazid,IDA Foundation,2017,65,106,1,1.0,0.651792385474625,46.4
+75088,Somalia,Eastern Mediterranean,Kanamycin,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6207300621659385,30.9
+75228,Papua New Guinea,Western Pacific,Streptomycin,Global Drug Facility (GDF),2017,134,13,1,1.0,0.6639257288624072,31.1
+76208,Burundi,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,28,-16,0,1.0,0.6521646060923829,31.0
+77561,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,194,2,1,1.0,0.6574836587434117,18.6
+77594,Kenya,Africa,Bedaquiline,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6566526862121944,39.6
+77645,Malawi,Africa,Isoniazid,Global Drug Facility (GDF),2018,29,27,1,1.0,0.6454899021748818,33.6
+79518,Armenia,Europe,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2018,4,47,1,1.0,0.5220874797544556,31.5
+80375,Pakistan,Eastern Mediterranean,Ethionamide,Global Drug Facility (GDF),2018,234,5,1,1.0,0.6352437583531461,21.6
+71916,Pakistan,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,161,40,1,1.0,0.6548067094082148,21.4
+72171,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,73,3,1,1.0,0.6338786769266163,31.8
+73803,Tajikistan,Europe,Isoniazid,Global Drug Facility (GDF),2017,77,1,1,1.0,0.6786225243132189,48.9
+75638,Uzbekistan,Europe,Bedaquiline,IDA Foundation,2017,145,69,1,1.0,0.6591903940557186,31.6
+75776,Haiti,Americas,Ethambutol,Global Drug Facility (GDF),2017,277,15,1,1.0,0.629952677116725,19.7
+76089,Bolivia (Plurinational State),Americas,Pyrazinamide,IDA Foundation,2017,218,-2,0,1.0,0.656641696014854,21.2
+76090,Bolivia (Plurinational State),Americas,Pyrazinamide,IDA Foundation,2017,218,-2,0,1.0,0.6517184244485229,21.2
+76664,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,180,99,1,1.0,0.6689832177898413,22.9
+76712,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,35,22,1,1.0,0.6172179555839645,31.3
+79011,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2018,40,0,0,1.0,0.6323028399323726,47.1
+68895,Sudan,Eastern Mediterranean,Ethionamide,Direct from Mfg,2017,36,28,1,1.0,0.6644700868308001,35.2
+70095,Nigeria,Africa,Clofazimine,Global Drug Facility (GDF),2017,7,5,1,1.0,0.651463334666137,31.5
+73190,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,178,-98,0,1.0,0.6466347806797417,19.9
+73273,Viet Nam,Western Pacific,Isoniazid,Global Drug Facility (GDF),2017,61,54,1,1.0,0.6767118144546364,32.5
+74185,Congo (Democratic Republic),Africa,TB molecular diagnostics,"PPM, through IDA",2017,313,-3,0,1.0,0.6666932799740536,33.7
+74723,Mozambique,Africa,Clofazimine,IDA Foundation,2017,86,0,0,1.0,0.6683344148619655,31.6
+75232,Pakistan,Eastern Mediterranean,TB molecular diagnostics,Global Drug Facility (GDF),2017,15,13,1,1.0,0.6485565060453576,42.6
+75411,Nigeria,Africa,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,229,0,0,1.0,0.6421019623387132,33.9
+76448,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6640754070686404,96.5
+77953,Angola,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,72,71,1,1.0,0.6752853383604184,51.1
+78365,Indonesia,South-East Asia,TB testing consumables/test kits,"PPM, through IDA",2017,110,-12,0,1.0,0.5456512875278878,31.6
+79336,Pakistan,Eastern Mediterranean,Linezolid,Global Drug Facility (GDF),2017,143,117,1,1.0,0.6643229850456815,41.4
+69688,Gambia,Africa,Amikacin,IDA Foundation,2017,6,0,0,0.0,0.4303776012084818,31.9
+69905,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,198,0,0,1.0,0.5791020467205963,20.6
+71348,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,133,0,0,1.0,0.6518521709994037,29.2
+71494,Sao Tome and Principe,Africa,Isoniazid,Direct from Mfg,2017,71,47,1,1.0,0.6594836046879644,32.5
+75042,Eritrea,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,Direct from Mfg,2017,116,10,1,1.0,0.6675938723093117,31.5
+76424,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.1
+79767,Bulgaria,Europe,Kanamycin,IDA Foundation,2018,40,0,0,0.0,0.39075788980315507,31.3
+70241,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,19,0,0,1.0,0.640788388767188,46.5
+72639,Kyrgyzstan,Europe,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,130,52,1,1.0,0.7125390090990222,31.2
+73202,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,149,29,1,1.0,0.7114525701924878,30.9
+73737,Pakistan,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,206,8,1,1.0,0.635074176731596,20.9
+73794,Not Defined,Multi-country grant,Cycloserine,Direct from Mfg,2017,0,44,1,1.0,0.6529034321605827,45.3
+73821,Niger,Africa,TB molecular diagnostics,Direct from Mfg,2017,59,-49,0,1.0,0.6635560640531943,28.4
+74406,Kazakhstan,Europe,Capreomycin,IDA Foundation,2018,24,0,0,1.0,0.5750747947838285,39.5
+74740,Mozambique,Africa,Delamanid,IDA Foundation,2017,58,0,0,1.0,0.6634172451807285,31.6
+76080,Bolivia (Plurinational State),Americas,Cycloserine,IDA Foundation,2017,218,-2,0,1.0,0.6493668884997224,21.2
+76432,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6600214436701821,96.9
+78399,South Sudan,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,111,2,1,1.0,0.6601999643847488,41.4
+79353,Uganda,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,120,9,1,1.0,0.6158479401017675,56.1
+80322,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,215,-7,0,1.0,0.6483422969341345,20.5
+71920,Pakistan,Eastern Mediterranean,Pyrazinamide,Global Drug Facility (GDF),2017,183,59,1,1.0,0.642851964528522,20.9
+72671,Kyrgyzstan,Europe,Delamanid,IDA Foundation,2017,130,-18,0,1.0,0.6906823156840091,31.2
+73274,Viet Nam,Western Pacific,Levofloxacin,Global Drug Facility (GDF),2017,61,54,1,1.0,0.6837622528122747,53.4
+73875,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,180,-106,0,1.0,0.633235757472966,21.4
+74407,Kazakhstan,Europe,Isoniazid,IDA Foundation,2018,24,0,0,1.0,0.5918332510528903,27.9
+76455,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6612201565434793,101.0
+76678,Kyrgyzstan,Europe,Cycloserine,IDA Foundation,2018,152,-37,0,1.0,0.7183882755438421,28.3
+76732,Morocco,Eastern Mediterranean,Clofazimine,IDA Foundation,2018,21,85,1,1.0,0.714458350702978,32.4
+77659,Madagascar,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,174,1,1,1.0,0.5349048702861358,2.3
+79318,Pakistan,Eastern Mediterranean,Cycloserine,Global Drug Facility (GDF),2017,126,90,1,1.0,0.6657284205787349,44.7
+80530,Djibouti,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2018,33,3,1,1.0,0.6361939554648967,31.3
+80532,Djibouti,Eastern Mediterranean,Amikacin,Global Drug Facility (GDF),2018,57,26,1,1.0,0.6473171821284801,48.1
+69717,Gambia,Africa,Amikacin,IDA Foundation,2017,30,0,0,0.0,0.43851034988386606,31.9
+72132,Somalia,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,92,47,1,1.0,0.6686393726337855,47.4
+73115,Armenia,Europe,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,155,0,0,1.0,0.5032766008447916,23.4
+73916,Morocco,Eastern Mediterranean,Pyrazinamide,IDA Foundation,2017,5,151,1,1.0,0.7011565090013411,32.2
+74554,Madagascar,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,183,-19,0,1.0,0.5464939207431538,-7.1
+75770,Haiti,Americas,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,277,-11,0,1.0,0.629952677116725,19.5
+75774,Haiti,Americas,Ethambutol,Global Drug Facility (GDF),2017,162,2,1,1.0,0.6502968719639505,20.0
+76085,Bolivia (Plurinational State),Americas,Kanamycin,IDA Foundation,2017,218,-2,0,1.0,0.648280449593188,21.2
+77453,Viet Nam,Western Pacific,Levofloxacin,Global Drug Facility (GDF),2017,87,88,1,1.0,0.6910850970391731,54.7
+77564,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,107,4,1,1.0,0.671348486378993,41.8
+78104,Angola,Africa,Isoniazid,IDA Foundation,2017,187,44,1,1.0,0.6334229919366633,21.7
+79884,Western Asia,Multi-country grant,Linezolid,IDA Foundation,2017,92,-2,0,1.0,0.6591903940557186,31.8
+80119,Moldova,Europe,Pyrazinamide,IDA Foundation,2018,180,1,1,1.0,0.6422503165375125,20.8
+68920,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6488887375879691,33.2
+70236,Not Defined,Multi-country grant,Kanamycin,Direct from Mfg,2017,28,0,0,1.0,0.6310796634639679,43.6
+70289,Not Defined,Multi-country grant,Ethambutol,Direct from Mfg,2017,23,0,0,1.0,0.6441471697009264,31.6
+74372,Kazakhstan,Europe,Amikacin,Direct from Mfg,2017,200,0,0,1.0,0.5381049317219609,10.8
+74551,South Sudan,Africa,Protionamide,Direct from Mfg,2017,87,3,1,1.0,0.6675938723093117,32.4
+76155,India,South-East Asia,Moxifloxacin,Direct from Mfg,2017,71,12,1,1.0,0.6768699667945743,46.6
+76450,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6622293809650396,77.5
+78323,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,132,-4,0,1.0,0.6081662555563268,31.1
+79334,Pakistan,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,143,117,1,1.0,0.6602986908035827,30.8
+79887,Western Asia,Multi-country grant,Ethionamide,IDA Foundation,2017,47,12,1,1.0,0.666443389296268,31.8
+70104,Nigeria,Africa,Delamanid,Global Drug Facility (GDF),2017,5,4,1,1.0,0.6487561871771165,31.5
+70582,Benin,Africa,Kanamycin,Global Drug Facility (GDF),2017,21,23,1,1.0,0.6487561871771165,31.5
+70931,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,67,33,1,1.0,0.6617636629124828,31.6
+71493,Sao Tome and Principe,Africa,Pyrazinamide,Direct from Mfg,2017,71,47,1,1.0,0.6595308694819608,32.5
+71781,Guinea-Bissau,Africa,Pyrazinamide,IDA Foundation,2017,85,14,1,1.0,0.6622638029652544,32.5
+72806,Burundi,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,28,-16,0,1.0,0.647159453312723,30.6
+76157,India,South-East Asia,Pyrazinamide,Direct from Mfg,2017,111,15,1,1.0,0.6785379401710568,42.5
+76449,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6582236815842992,77.5
+79317,Pakistan,Eastern Mediterranean,Capreomycin,Global Drug Facility (GDF),2017,126,90,1,1.0,0.6643229850456815,44.6
+79561,Philippines,Western Pacific,Clofazimine,Direct from Mfg,2018,34,0,0,1.0,0.6649326794494381,41.8
+79649,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2018,219,0,0,1.0,0.5643603817783472,20.7
+70114,Nigeria,Africa,Cycloserine,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6578628961054783,31.8
+70215,Mozambique,Africa,Cycloserine,IDA Foundation,2017,70,4,1,1.0,0.6679000735402395,48.0
+74155,Myanmar,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,202,-102,0,1.0,0.5636765014924379,17.0
+75343,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,93,-2,0,1.0,0.6707608941706128,51.0
+76442,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6638686844088842,101.0
+76456,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6568182460512458,77.5
+76463,Ethiopia,Africa,PAS Sodium,Global Drug Facility (GDF),2017,56,74,1,1.0,0.6653311643954606,77.8
+77580,Kenya,Africa,Linezolid,Global Drug Facility (GDF),2018,34,55,1,1.0,0.6571631628341331,39.8
+79868,Western Asia,Multi-country grant,Ethionamide,IDA Foundation,2018,0,59,1,1.0,0.6512738476109773,31.5
+79983,Kazakhstan,Europe,PAS Sodium,IDA Foundation,2018,18,0,0,1.0,0.5857939119234875,37.0
+70251,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2017,16,0,0,1.0,0.640788388767188,44.9
+71911,Djibouti,Eastern Mediterranean,Cycloserine,Direct from Mfg,2017,49,3,1,1.0,0.636380879258286,32.0
+73169,Niger,Africa,Isoniazid,IMRES,2017,59,10,1,1.0,0.6615666339810187,33.4
+73909,Bangladesh,South-East Asia,Kanamycin,Direct from Mfg,2017,204,97,1,1.0,0.6449275262796087,15.9
+74055,Morocco,Eastern Mediterranean,Pyrazinamide,IDA Foundation,2017,24,1,1,1.0,0.7104162879978355,33.1
+74089,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,30,40,1,1.0,0.655630674098697,27.5
+74550,South Sudan,Africa,Pyrazinamide,Direct from Mfg,2017,87,3,1,1.0,0.6676411371033081,32.3
+76461,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6582236815842992,77.5
+77555,Côte d'Ivoire,Africa,Ethambutol,IDA Foundation,2017,139,33,1,1.0,0.6841819499007512,39.1
+78176,Turkmenistan,Europe,Ethionamide,Direct from Mfg,2017,433,-156,0,1.0,0.6203227626024702,15.7
+79390,Kyrgyzstan,Europe,Kanamycin,IDA Foundation,2018,152,80,1,1.0,0.7064339259195821,28.2
+79497,Armenia,Europe,Pyrazinamide,IDA Foundation,2017,338,6,1,1.0,0.5497414941942685,20.7
+79521,Armenia,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,338,11,1,1.0,0.5548707990964993,20.7
+80523,Guatemala,Americas,Bedaquiline,Global Drug Facility (GDF),2018,14,0,0,1.0,0.6568182460512458,31.3
+67850,Tajikistan,Europe,Capreomycin,Global Drug Facility (GDF),2017,31,10,1,1.0,0.6778562790337403,48.2
+71767,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,146,0,0,1.0,0.6404645258897318,30.9
+74410,Kazakhstan,Europe,Pyrazinamide,IDA Foundation,2018,24,0,0,1.0,0.5841678910960396,27.1
+75176,Oceania,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2017,95,-16,0,1.0,0.6542414658663831,27.8
+75288,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,63,-27,0,1.0,0.6136413150280451,31.8
+75819,Haiti,Americas,Kanamycin,Global Drug Facility (GDF),2017,149,0,0,1.0,0.6610391222377611,31.2
+75864,Kazakhstan,Europe,Linezolid,Direct from Mfg,2018,56,0,0,1.0,0.5571882178991922,39.9
+80010,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2018,152,2,1,1.0,0.6277975662979048,21.1
+70012,Bhutan,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.6545628989864462,32.2
+73091,Côte d'Ivoire,Africa,Bedaquiline,IDA Foundation,2017,194,1,1,1.0,0.6540296488566767,20.5
+74636,Tanzania (United Republic),Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,93,10,1,1.0,0.6282292923482663,43.2
+74823,Mozambique,Africa,Ethambutol,IDA Foundation,2017,73,0,0,1.0,0.6739708672968739,43.2
+75817,Haiti,Americas,Kanamycin,Global Drug Facility (GDF),2017,277,32,1,1.0,0.6286541252250052,19.5
+76734,Morocco,Eastern Mediterranean,Streptomycin,IDA Foundation,2018,21,85,1,1.0,0.714458350702978,32.4
+76786,Mali,Africa,Isoniazid,IDA Foundation,2017,384,-363,0,1.0,0.6337233524115441,19.9
+78195,Niger,Africa,Isoniazid+Rifampicin - FDC,Other n/s,2018,34,59,1,1.0,0.6696744034672817,44.6
+79012,Not Defined,Multi-country grant,Ethambutol,Direct from Mfg,2018,21,0,0,1.0,0.6529034321605827,45.7
+79532,Chad,Africa,Isoniazid,Global Drug Facility (GDF),2017,183,80,1,1.0,0.638390713647277,21.5
+72442,Pakistan,Eastern Mediterranean,Delamanid,Global Drug Facility (GDF),2017,88,12,1,1.0,0.6580781691549111,31.8
+74003,Zimbabwe,Africa,TB molecular diagnostics,"PPM, through IDA",2017,43,0,0,1.0,0.6772991710786519,28.1
+74025,Zimbabwe,Africa,Delamanid,Global Drug Facility (GDF),2017,42,0,0,1.0,0.6756697673575383,31.3
+74471,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,234,24,1,1.0,0.6383146137944646,15.8
+74532,Eritrea,Africa,Isoniazid,Direct from Mfg,2017,110,9,1,1.0,0.6675938723093117,31.3
+74545,South Sudan,Africa,Kanamycin,Direct from Mfg,2017,87,3,1,1.0,0.6661884367762584,31.6
+76784,Mali,Africa,Clofazimine,IDA Foundation,2017,384,-363,0,1.0,0.6349747805791176,19.9
+69718,Gambia,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,25,0,0,0.0,0.4417760786097765,31.7
+70100,Nigeria,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6534503046691386,32.2
+70232,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,17,0,0,1.0,0.640788388767188,44.8
+70256,Not Defined,Multi-country grant,Bedaquiline,Direct from Mfg,2017,10,0,0,1.0,0.6385032857997426,31.5
+70580,Benin,Africa,Clofazimine,Global Drug Facility (GDF),2017,21,23,1,1.0,0.6503768957596027,31.5
+73246,Sao Tome and Principe,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,201,66,1,1.0,0.6085302176658246,16.0
+76854,Korea (Democratic Peoples Republic),South-East Asia,Cycloserine,IDA Foundation,2017,155,105,1,1.0,0.666025559363924,27.8
+77514,Ukraine,Europe,Cycloserine,IDA Foundation,2018,51,0,0,1.0,0.6687964552513961,50.8
+78006,Turkmenistan,Europe,Capreomycin,IDA Foundation,2017,107,72,1,1.0,0.677224839417313,46.3
+78520,Kazakhstan,Europe,Protionamide,IDA Foundation,2018,13,1,1,1.0,0.5835514632263151,27.0
+80561,Malawi,Africa,Cycloserine,Global Drug Facility (GDF),2018,164,-4,0,1.0,0.6354561480929963,20.1
+71116,Tajikistan,Europe,Capreomycin,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6795437379775978,47.3
+72653,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,88,47,1,1.0,0.7063615484395231,31.8
+73401,Moldova,Europe,Pyrazinamide,IDA Foundation,2017,177,26,1,1.0,0.6583397719505448,21.1
+73781,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,0,19,1,1.0,0.6406989784014041,32.1
+74348,Azerbaijan,Europe,PAS Sodium,Direct from Mfg,2017,291,3,1,1.0,0.6326832481934819,15.4
+77876,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2018,23,0,0,1.0,0.6426629029435035,46.3
+78083,Angola,Africa,Cycloserine,IDA Foundation,2017,106,11,1,1.0,0.666025559363924,50.8
+80537,Malawi,Africa,Pyrazinamide,Global Drug Facility (GDF),2018,143,1,1,1.0,0.6490074234623315,30.8
+73352,Moldova,Europe,TB molecular diagnostics,Direct from Mfg,2017,77,-1,0,1.0,0.6639724420702164,27.5
+74225,Eritrea,Africa,Kanamycin,IDA Foundation,2017,117,50,1,1.0,0.6649049020941389,31.6
+74472,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,234,24,1,1.0,0.6395100946093272,16.2
+78463,Uganda,Africa,TB molecular diagnostics,"PPM, through IDA",2017,88,8,1,1.0,0.6481103488799014,70.7
+79080,Uzbekistan,Europe,Pyrazinamide,IDA Foundation,2017,130,-28,0,1.0,0.6723423795746055,33.6
+80032,Burundi,Africa,TB molecular diagnostics,Other n/s,2018,100,0,0,1.0,0.66084635905422,30.4
+70102,Nigeria,Africa,Protionamide,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6541673220909102,31.9
+71733,South Sudan,Africa,Ethambutol,Direct from Mfg,2017,167,9,1,1.0,0.6448684246517982,16.9
+71910,Djibouti,Eastern Mediterranean,Streptomycin,Direct from Mfg,2017,121,11,1,1.0,0.6377076841623911,31.9
+73394,Afghanistan,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,129,3,1,1.0,0.6645025944352769,43.6
+73948,Morocco,Eastern Mediterranean,Levofloxacin,IDA Foundation,2017,8,40,1,1.0,0.7011565090013411,31.9
+75215,Côte d'Ivoire,Africa,Moxifloxacin,IDA Foundation,2017,69,145,1,1.0,0.678334390193255,42.5
+78085,Angola,Africa,Kanamycin,IDA Foundation,2017,106,11,1,1.0,0.6619715959654658,46.8
+79762,Bulgaria,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,38,0,0,0.0,0.3921686126759766,31.5
+71122,Tajikistan,Europe,Isoniazid,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6745257958226133,31.5
+71819,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.6500056489650714,25.7
+72642,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,69,108,1,1.0,0.713837560990742,32.5
+73726,Kosovo,Europe,Ethambutol,IDA Foundation,2017,268,19,1,0.0,0.3884271865300823,-41.9
+73751,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,184,-116,0,1.0,0.5914552482713274,22.8
+74401,Kazakhstan,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,79,0,0,1.0,0.5966206391247543,27.4
+74470,Bangladesh,South-East Asia,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,234,24,1,1.0,0.6484224362942662,16.3
+74479,Cambodia,Western Pacific,Isoniazid,IDA Foundation,2017,59,6,1,1.0,0.6913742748872611,35.1
+74743,Mozambique,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IDA Foundation,2017,81,0,0,1.0,0.6751695801701711,47.8
+76077,Bolivia (Plurinational State),Americas,Cycloserine,IDA Foundation,2017,118,-13,0,1.0,0.6609056727648024,32.8
+77906,Benin,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,0,0,0,1.0,0.6517823312926561,31.5
+78198,Niger,Africa,Isoniazid,Other n/s,2018,34,59,1,1.0,0.6582666368619865,33.1
+80060,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,21,0,0,1.0,0.6185617538351005,31.5
+80334,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,151,-42,0,1.0,0.6071824328412236,30.9
+70243,Not Defined,Multi-country grant,Isoniazid,Direct from Mfg,2017,19,0,0,1.0,0.6285839350080096,32.2
+75189,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,170,4,1,1.0,0.6496210706609322,22.5
+76307,Indonesia,South-East Asia,Bedaquiline,IDA Foundation,2017,138,42,1,1.0,0.5591319242304628,31.2
+80300,Armenia,Europe,PAS Sodium,IDA Foundation,2017,369,49,1,1.0,0.5802249482882447,20.3
+80313,Côte d'Ivoire,Africa,Levofloxacin,IDA Foundation,2018,116,66,1,1.0,0.6682039083836725,31.4
+80406,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+70047,Bhutan,South-East Asia,Pyrazinamide,Global Drug Facility (GDF),2017,105,6,1,1.0,0.6630260922407625,32.0
+70126,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,150,0,0,1.0,0.572217345800499,30.9
+72814,Burundi,Africa,Protionamide,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6649631355377099,24.3
+73655,Nigeria,Africa,Levofloxacin,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6649133344631166,46.3
+75781,Tajikistan,Europe,Amikacin,Global Drug Facility (GDF),2017,238,50,1,1.0,0.643547033980166,19.8
+76642,Myanmar,South-East Asia,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,229,78,1,1.0,0.5697799471516193,21.2
+76711,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,35,22,1,1.0,0.6153852107129972,31.3
+77878,Not Defined,Multi-country grant,Moxifloxacin,Direct from Mfg,2017,74,0,0,1.0,0.6470654200644715,48.6
+79159,Azerbaijan,Europe,Kanamycin,Direct from Mfg,2018,104,10,1,1.0,0.6580781691549111,31.6
+79294,Pakistan,Eastern Mediterranean,Capreomycin,Global Drug Facility (GDF),2017,169,78,1,1.0,0.6550479032687824,23.0
+79867,Western Asia,Multi-country grant,Ethambutol,IDA Foundation,2018,0,59,1,1.0,0.6512738476109773,32.2
+80118,Moldova,Europe,Cycloserine,IDA Foundation,2018,180,1,1,1.0,0.6388123416821775,20.8
+73388,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,208,0,0,1.0,0.5572131341339408,20.8
+74381,Kazakhstan,Europe,Linezolid,Direct from Mfg,2017,200,0,0,1.0,0.5306184480929418,10.6
+76676,Kyrgyzstan,Europe,Ethambutol,IDA Foundation,2018,152,-37,0,1.0,0.7183012760784523,24.1
+76939,Zimbabwe,Africa,Cycloserine,Global Drug Facility (GDF),2018,27,-2,0,1.0,0.6748648695008033,32.8
+77334,Bulgaria,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2018,113,0,0,0.0,0.39703192690159816,28.4
+77638,Malawi,Africa,Bedaquiline,Global Drug Facility (GDF),2017,180,-5,0,1.0,0.6390689531319428,20.4
+77661,Madagascar,Africa,Ethambutol,Global Drug Facility (GDF),2018,174,1,1,1.0,0.5069486677847744,-0.5
+78009,Turkmenistan,Europe,Levofloxacin,IDA Foundation,2017,107,72,1,1.0,0.6786302749503663,46.4
+79111,Uzbekistan,Europe,Pyrazinamide,IDA Foundation,2017,107,69,1,1.0,0.6681113626727505,32.1
+79142,Armenia,Europe,TB molecular diagnostics,"PPM, through IDA",2017,265,-23,0,1.0,0.5477187343301452,23.9
+79283,Pakistan,Eastern Mediterranean,Ethionamide,Global Drug Facility (GDF),2017,436,-326,0,1.0,0.6432001459051498,21.7
+71672,Guinea-Bissau,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,135,5,1,1.0,0.6618685954862187,31.1
+73392,Afghanistan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,75,0,0,1.0,0.6365967641378327,27.8
+77925,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2018,35,0,0,1.0,0.6429872491243555,28.9
+70132,Zimbabwe,Africa,Rifampicin,Global Drug Facility (GDF),2017,14,0,0,1.0,0.6791885823741005,46.6
+74345,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2017,292,3,1,1.0,0.6290995445219305,14.8
+76954,Pakistan,Eastern Mediterranean,Ethambutol,Global Drug Facility (GDF),2017,192,75,1,1.0,0.6337956626347765,22.1
+73796,Not Defined,Multi-country grant,Delamanid,Direct from Mfg,2017,0,44,1,1.0,0.6314231724979804,31.5
+75098,Somalia,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,514,-370,0,1.0,0.5923206847884829,17.7
+75772,Haiti,Americas,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,162,2,1,1.0,0.6514955848372477,21.3
+75794,Tajikistan,Europe,Delamanid,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6341710077075879,19.8
+76624,Chad,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,Global Drug Facility (GDF),2017,199,-46,0,1.0,0.640956814435846,22.7
+77619,Malawi,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,129,-43,0,1.0,0.6562644026198029,43.8
+79900,Western Asia,Multi-country grant,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,97,78,1,1.0,0.670674406198123,43.2
+71117,Tajikistan,Europe,Cycloserine,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6809491735106511,47.9
+71873,Pakistan,Eastern Mediterranean,TB molecular diagnostics,Global Drug Facility (GDF),2017,35,19,1,1.0,0.6499281970393824,42.9
+73752,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,184,-116,0,1.0,0.5949087017247809,22.8
+74073,Zimbabwe,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,57,0,0,1.0,0.6929088765756559,48.1
+74232,Eritrea,Africa,Isoniazid,Direct from Mfg,2017,19,144,1,1.0,0.6547896918420558,32.2
+75767,Haiti,Americas,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,277,33,1,1.0,0.629952677116725,19.5
+80572,Malawi,Africa,Isoniazid,Global Drug Facility (GDF),2018,161,-87,0,1.0,0.6378989117680057,19.8
+70043,Bhutan,South-East Asia,Cycloserine,Global Drug Facility (GDF),2017,105,6,1,1.0,0.6637431096625341,32.3
+70581,Benin,Africa,Ethambutol,Global Drug Facility (GDF),2017,21,23,1,1.0,0.6501616227101699,32.2
+71120,Tajikistan,Europe,Linezolid,Global Drug Facility (GDF),2017,119,10,1,1.0,0.677351377191415,44.8
+71784,Guinea-Bissau,Africa,Kanamycin,IDA Foundation,2017,96,2,1,1.0,0.6615753848539727,32.0
+74168,Myanmar,South-East Asia,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,229,-67,0,1.0,0.5595134412645494,16.2
+76091,Bolivia (Plurinational State),Americas,Pyrazinamide,IDA Foundation,2017,218,-2,0,1.0,0.6517184244485229,21.2
+76879,Armenia,Europe,Levofloxacin,IDA Foundation,2017,157,24,1,1.0,0.5307953427847559,23.7
+80337,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,151,-42,0,1.0,0.6071824328412236,30.9
+70389,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6523532796649172,34.9
+71757,Mongolia,Western Pacific,Linezolid,Global Drug Facility (GDF),2017,196,1,1,1.0,0.6258594835717578,19.7
+71766,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,146,0,0,1.0,0.6415509647962663,30.9
+75722,Zimbabwe,Africa,TB molecular diagnostics,"PPM, through IDA",2017,175,16,1,1.0,0.6670676886559493,20.5
+76445,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.662669971535587,96.9
+76677,Kyrgyzstan,Europe,Capreomycin,IDA Foundation,2018,152,-37,0,1.0,0.6692405255912827,29.5
+79100,Uzbekistan,Europe,Kanamycin,IDA Foundation,2017,107,69,1,1.0,0.6650379537632146,32.1
+68922,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6488887375879691,33.2
+71878,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,218,0,0,1.0,0.6228436690480357,19.5
+73243,Togo,Africa,TB molecular diagnostics,"PPM, through IDA",2017,167,-22,0,1.0,0.6409056083211155,19.3
+73876,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,180,-106,0,1.0,0.633235757472966,21.4
+74361,Azerbaijan,Europe,Protionamide,Direct from Mfg,2017,174,2,1,1.0,0.6434694754836107,17.6
+76452,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6582236815842992,77.5
+76743,Burkina Faso,Africa,Linezolid,Global Drug Facility (GDF),2017,34,46,1,1.0,0.654778172035879,31.5
+77972,Angola,Africa,Pyrazinamide,IDA Foundation,2017,79,51,1,1.0,0.6723423795746055,45.4
+80403,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+80534,Djibouti,Eastern Mediterranean,Pyrazinamide,Global Drug Facility (GDF),2018,57,26,1,1.0,0.6447541386031077,32.3
+71779,Guinea-Bissau,Africa,Kanamycin,IDA Foundation,2017,85,14,1,1.0,0.6607728830921686,33.1
+71877,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,218,0,0,1.0,0.6228436690480357,19.5
+73181,Niger,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IMRES,2017,90,1,1,1.0,0.6687433836844588,32.7
+73218,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,184,-101,0,1.0,0.5948396924685011,17.7
+74194,Tanzania (United Republic),Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,24,141,1,1.0,0.6543896716883562,48.2
+75771,Haiti,Americas,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,277,-11,0,1.0,0.629952677116725,19.7
+76882,Armenia,Europe,Protionamide,IDA Foundation,2017,157,24,1,1.0,0.5280364806192,24.7
+76952,Pakistan,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,192,75,1,1.0,0.6312614854213958,22.1
+77951,Angola,Africa,TB molecular diagnostics,Direct from Mfg,2017,425,0,0,1.0,0.6237477821949112,17.4
+79785,Nepal,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,212,3,1,1.0,0.5547085115435527,22.9
+68657,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,42,63,1,1.0,0.6654433865654267,32.4
+68896,Sudan,Eastern Mediterranean,Kanamycin,Direct from Mfg,2017,36,28,1,1.0,0.6630646512977468,35.2
+69861,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+73797,Tajikistan,Europe,Ethambutol,Global Drug Facility (GDF),2017,38,34,1,1.0,0.6591465822872887,31.5
+74066,Zimbabwe,Africa,Linezolid,Global Drug Facility (GDF),2017,26,3,1,1.0,0.6805869370387753,31.3
+74377,Kazakhstan,Europe,Moxifloxacin,Direct from Mfg,2017,200,0,0,1.0,0.5299336574296077,10.8
+76617,Chad,Africa,Clofazimine,Global Drug Facility (GDF),2017,108,36,1,1.0,0.6580781691549111,31.6
+77578,Kenya,Africa,Levofloxacin,Global Drug Facility (GDF),2018,34,55,1,1.0,0.6604146244707872,54.2
+79609,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,351,160,1,1.0,0.6436806579296986,22.5
+79874,Western Asia,Multi-country grant,Pyrazinamide,IDA Foundation,2018,0,59,1,1.0,0.6529418209874598,32.2
+79902,Western Asia,Multi-country grant,Ethambutol,IDA Foundation,2017,97,78,1,1.0,0.666443389296268,32.2
+69686,Gambia,Africa,Pyrazinamide,IDA Foundation,2017,6,0,0,0.0,0.43926237498448656,32.2
+70255,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,11,0,0,1.0,0.6450627367343361,31.5
+72654,Kyrgyzstan,Europe,Delamanid,IDA Foundation,2017,88,47,1,1.0,0.6906823156840091,31.8
+74173,Myanmar,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,229,2,1,1.0,0.5700507297903515,16.4
+74364,Azerbaijan,Europe,Capreomycin,Direct from Mfg,2017,174,2,1,1.0,0.6469841326886812,16.3
+74379,Kazakhstan,Europe,Protionamide,Direct from Mfg,2017,200,0,0,1.0,0.5348919319818112,11.3
+74504,Mozambique,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,61,0,0,1.0,0.6751695801701711,50.3
+76453,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6609308290733199,77.5
+76783,Mali,Africa,Amikacin,IDA Foundation,2017,384,-363,0,1.0,0.6349747805791176,19.9
+77613,Kyrgyzstan,Europe,TB testing consumables/test kits,Other n/s,2018,163,-84,0,1.0,0.6558195312095756,20.3
+70127,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,150,0,0,1.0,0.572217345800499,30.9
+71785,Guinea-Bissau,Africa,Levofloxacin,IDA Foundation,2017,96,2,1,1.0,0.6629808203870261,31.4
+72811,Burundi,Africa,Kanamycin,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6681587961162617,24.3
+72817,Burundi,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,30,-10,0,1.0,0.6583521507901967,34.7
+73689,Nigeria,Africa,Kanamycin,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6442310980176522,19.9
+74068,Zimbabwe,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,16,0,0,1.0,0.6672757035862218,46.2
+74145,Myanmar,South-East Asia,Ethionamide,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.567745256205038,17.4
+74213,Tanzania (United Republic),Africa,Clofazimine,Global Drug Facility (GDF),2017,47,86,1,1.0,0.6569242054083161,31.6
+75089,Somalia,Eastern Mediterranean,Levofloxacin,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6320962460730036,30.7
+75214,Côte d'Ivoire,Africa,Kanamycin,IDA Foundation,2017,69,145,1,1.0,0.6754791396680941,45.6
+76881,Armenia,Europe,PAS Sodium,IDA Foundation,2017,157,24,1,1.0,0.5725123237519117,23.9
+77529,Mozambique,Africa,Pyrazinamide,IDA Foundation,2017,122,162,1,1.0,0.6723423795746055,41.5
+78012,Turkmenistan,Europe,Pyrazinamide,IDA Foundation,2017,107,72,1,1.0,0.6759549574582311,32.2
+79888,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2017,47,12,1,1.0,0.666443389296268,32.2
+80552,Malawi,Africa,Cycloserine,Global Drug Facility (GDF),2018,164,-122,0,1.0,0.6354561480929963,20.1
+70935,Sudan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,107,35,1,1.0,0.6673001657216596,48.3
+71773,Guinea-Bissau,Africa,Streptomycin,Global Drug Facility (GDF),2017,170,7,1,1.0,0.6438638860757424,19.8
+72807,Burundi,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,28,-16,0,1.0,0.6521646060923829,31.0
+75795,Tajikistan,Europe,Protionamide,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6533627421129683,20.2
+76076,Bolivia (Plurinational State),Americas,Ethionamide,IDA Foundation,2017,118,-13,0,1.0,0.659500237231749,32.8
+76741,Burkina Faso,Africa,Amikacin,Global Drug Facility (GDF),2017,34,46,1,1.0,0.6497730192562191,31.2
+78160,Turkmenistan,Europe,Protionamide,Direct from Mfg,2017,221,49,1,1.0,0.6109152084640789,16.0
+79932,Western Asia,Multi-country grant,Kanamycin,IDA Foundation,2018,113,-8,0,1.0,0.6683344148619655,31.5
+80580,Uganda,Africa,Clofazimine,Global Drug Facility (GDF),2017,31,267,1,1.0,0.667528327807815,65.2
+69187,Central African Republic,Africa,Clofazimine,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.654778172035879,31.5
+70276,Madagascar,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5186376526551298,13.3
+71821,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.64642194529352,25.7
+72824,Paraguay,Americas,TB molecular diagnostics,Direct from Mfg,2017,44,4,1,1.0,0.6558621744488692,28.3
+72839,Côte d'Ivoire,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,208,1,1,1.0,0.6544290098625936,20.6
+73468,Sudan,Eastern Mediterranean,Isoniazid,Direct from Mfg,2017,108,26,1,1.0,0.6777263776747803,45.0
+76730,Morocco,Eastern Mediterranean,Linezolid,IDA Foundation,2018,21,85,1,1.0,0.697759187473663,33.6
+77905,Benin,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,0,0,0,1.0,0.6541673220909102,31.5
+80413,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2017,192,96,1,1.0,0.6326910086634161,20.5
+70097,Nigeria,Africa,Kanamycin,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6519593847960528,42.7
+73090,Côte d'Ivoire,Africa,Pyrazinamide,IDA Foundation,2017,194,1,1,1.0,0.6557996503355291,20.5
+74156,Myanmar,South-East Asia,Ethionamide,Global Drug Facility (GDF),2017,202,-102,0,1.0,0.567745256205038,17.4
+76437,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6582236815842992,77.5
+76614,Chad,Africa,Ethambutol,Global Drug Facility (GDF),2017,113,107,1,1.0,0.6618685954862187,31.6
+76859,Korea (Democratic Peoples Republic),South-East Asia,Ethionamide,IDA Foundation,2017,111,147,1,1.0,0.666025559363924,48.4
+76868,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+77504,Kazakhstan,Europe,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2018,58,0,0,1.0,0.6002556347285625,27.7
+78556,Zanzibar,Africa,TB molecular diagnostics,"PPM, through IDA",2017,229,45,1,1.0,0.6273561921142441,18.3
+79607,Pakistan,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,351,160,1,1.0,0.6411464807163181,22.5
+80265,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2018,243,0,0,1.0,0.5603222323334396,20.3
+72083,Togo,Africa,TB molecular diagnostics,"PPM, through IDA",2017,96,-13,0,1.0,0.6520617791625766,28.4
+72441,Pakistan,Eastern Mediterranean,Bedaquiline,Global Drug Facility (GDF),2017,81,-2,0,1.0,0.6580781691549111,31.8
+74969,Fiji,Western Pacific,TB molecular diagnostics,Direct from Mfg,2017,37,59,1,1.0,0.655630674098697,27.6
+76103,India,South-East Asia,Clarithromycin,Direct from Mfg,2017,32,158,1,1.0,0.671184978877288,51.9
+76422,Ethiopia,Africa,Clofazimine,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6608239454319862,77.5
+76608,Chad,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,108,166,1,1.0,0.6559689474828938,31.6
+76889,Armenia,Europe,PAS Sodium,IDA Foundation,2017,157,56,1,1.0,0.5446488725182064,23.9
+77478,Mozambique,Africa,Cycloserine,IDA Foundation,2017,331,113,1,1.0,0.638558484250669,20.7
+77973,Angola,Africa,Moxifloxacin,IDA Foundation,2017,79,51,1,1.0,0.6718731190714202,48.3
+78511,Sudan,Eastern Mediterranean,Kanamycin,Direct from Mfg,2018,103,40,1,1.0,0.6655621466549748,42.8
+79316,Pakistan,Eastern Mediterranean,Amikacin,Global Drug Facility (GDF),2017,126,90,1,1.0,0.6657284205787349,45.7
+80564,Malawi,Africa,Isoniazid,Global Drug Facility (GDF),2018,164,-4,0,1.0,0.6354561480929963,20.1
+72170,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,73,3,1,1.0,0.6338786769266163,31.8
+73795,Not Defined,Multi-country grant,Kanamycin,Direct from Mfg,2017,0,44,1,1.0,0.6353243364869922,44.7
+74171,Myanmar,South-East Asia,TB testing equipment (non-molecular),Direct from Mfg,2017,61,12,1,1.0,0.5983924779665679,31.5
+75524,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2017,385,0,0,1.0,0.5673340209266876,19.9
+76623,Chad,Africa,Isoniazid,Global Drug Facility (GDF),2017,199,-46,0,1.0,0.6302236429900488,22.7
+76737,Burkina Faso,Africa,Cycloserine,Global Drug Facility (GDF),2017,34,46,1,1.0,0.6561836075689323,31.5
+79008,Not Defined,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2018,31,0,0,1.0,0.6260331386101892,37.3
+79402,Armenia,Europe,Ethambutol,IDA Foundation,2018,34,78,1,0.0,0.49802546590099117,31.5
+79761,Bulgaria,Europe,Ethambutol,IDA Foundation,2018,38,0,0,0.0,0.4010701528388807,31.5
+79880,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2017,92,-2,0,1.0,0.6605958295887718,31.8
+70009,Bhutan,South-East Asia,Kanamycin,Global Drug Facility (GDF),2017,32,28,1,1.0,0.6566526862121944,31.7
+71012,Senegal,Africa,Moxifloxacin,IDA Foundation,2017,95,17,1,1.0,0.6589751210062856,48.3
+71114,Tajikistan,Europe,Clofazimine,Global Drug Facility (GDF),2017,119,10,1,1.0,0.677351377191415,41.9
+71735,South Sudan,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,167,9,1,1.0,0.6412847209802468,16.1
+76619,Chad,Africa,Ethambutol,Global Drug Facility (GDF),2017,108,36,1,1.0,0.6578628961054783,32.0
+79542,Chad,Africa,Protionamide,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6394632183586803,21.2
+80585,Uganda,Africa,Linezolid,Global Drug Facility (GDF),2017,1,139,1,1.0,0.6588960346296837,63.9
+69714,Gambia,Africa,Ethionamide,IDA Foundation,2017,30,0,0,0.0,0.43759440160800406,31.5
+70930,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,67,33,1,1.0,0.6567585101328229,31.3
+71823,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.64642194529352,25.7
+72641,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,130,16,1,1.0,0.7114525701924878,31.1
+73397,Moldova,Europe,Capreomycin,IDA Foundation,2017,177,26,1,1.0,0.6578705114473594,22.9
+75090,Somalia,Eastern Mediterranean,Levofloxacin,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6307976941812838,30.7
+78402,Bangladesh,South-East Asia,Clofazimine,IDA Foundation,2017,216,22,1,1.0,0.6613361154342554,20.8
+79014,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2018,21,0,0,1.0,0.653372692663768,42.5
+79075,Uzbekistan,Europe,Ethambutol,IDA Foundation,2017,111,-49,0,1.0,0.670674406198123,35.7
+80335,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,151,-42,0,1.0,0.6071824328412236,30.9
+70249,Not Defined,Multi-country grant,Ethambutol,Direct from Mfg,2017,16,0,0,1.0,0.6352506016746762,32.2
+71010,Senegal,Africa,Ethambutol,IDA Foundation,2017,95,17,1,1.0,0.6605958295887718,53.5
+73080,Côte d'Ivoire,Africa,Ethambutol,IDA Foundation,2017,218,5,1,1.0,0.6645873594821844,20.6
+73207,Kyrgyzstan,Europe,Protionamide,IDA Foundation,2017,149,29,1,1.0,0.7147770723829108,40.2
+73390,Indonesia,South-East Asia,Linezolid,IDA Foundation,2017,208,0,0,1.0,0.5705552658584255,20.8
+74533,Eritrea,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,110,9,1,1.0,0.6679169504863728,31.5
+74697,Djibouti,Eastern Mediterranean,Bedaquiline,Global Drug Facility (GDF),2017,24,27,1,1.0,0.6345732468824105,31.5
+75858,Kazakhstan,Europe,Levofloxacin,Direct from Mfg,2018,56,0,0,1.0,0.5749565901147388,40.7
+76435,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6598443901667854,77.5
+78020,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2018,33,0,0,1.0,0.6334542899275479,31.7
+80311,Côte d'Ivoire,Africa,Amikacin,IDA Foundation,2018,116,66,1,1.0,0.6763054220234086,31.4
+69131,Central African Republic,Africa,Isoniazid,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.6545628989864462,32.2
+71905,Djibouti,Eastern Mediterranean,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,156,-3,0,1.0,0.648880879258286,20.4
+73798,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,0,43,1,1.0,0.6406989784014041,31.3
+73807,Not Defined,Multi-country grant,Kanamycin,Direct from Mfg,2017,0,57,1,1.0,0.6353243364869922,44.6
+74190,Tanzania (United Republic),Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,81,15,1,1.0,0.650599306309928,47.4
+74236,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,55,0,0,1.0,0.6532955981842108,29.5
+74271,Morocco,Eastern Mediterranean,Isoniazid,IDA Foundation,2017,65,8,1,1.0,0.706846288143776,32.5
+74734,Mozambique,Africa,Protionamide,IDA Foundation,2017,86,0,0,1.0,0.6739708672968739,45.2
+76462,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6622293809650396,77.5
+76867,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+78177,Turkmenistan,Europe,Pyrazinamide,Direct from Mfg,2017,433,-156,0,1.0,0.6226742985512708,15.7
+78414,Bangladesh,South-East Asia,Moxifloxacin,IDA Foundation,2017,178,-2,0,1.0,0.6672062904846189,21.7
+78759,Central African Republic,Africa,TB molecular diagnostics,Direct from Mfg,2017,41,0,0,1.0,0.6540099655162108,27.5
+77875,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2018,35,0,0,1.0,0.6451896650434643,46.5
+77904,Benin,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,0,0,0,1.0,0.6541673220909102,31.5
+78517,Kazakhstan,Europe,Isoniazid,IDA Foundation,2018,13,1,1,1.0,0.5980179429175237,26.7
+80104,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,41,0,0,1.0,0.6252562936452641,31.5
+80371,Pakistan,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2018,176,13,1,1.0,0.6517334823586022,20.6
+71769,Guinea-Bissau,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,57,120,1,1.0,0.6618685954862187,32.9
+72096,Somalia,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,92,45,1,1.0,0.6686393726337855,47.4
+73728,Kosovo,Europe,Kanamycin,IDA Foundation,2017,268,19,1,0.0,0.3878952716364653,-45.2
+76749,Burkina Faso,Africa,Bedaquiline,Global Drug Facility (GDF),2017,187,80,1,1.0,0.6342272066291851,19.7
+76864,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+77124,Bhutan,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2018,75,5,1,1.0,0.6594836046879644,31.8
+77593,Kenya,Africa,Kanamycin,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6594338881219418,56.3
+77882,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2017,43,0,0,1.0,0.6432466192122789,46.4
+80235,Eritrea,Africa,Isoniazid,Direct from Mfg,2018,99,20,1,1.0,0.6624909652373643,32.3
+70109,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6635078989300632,46.9
+73208,Kyrgyzstan,Europe,Cycloserine,IDA Foundation,2017,149,29,1,1.0,0.7134047922812229,39.3
+73850,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.40336086873912547,31.7
+74488,Cambodia,Western Pacific,Isoniazid,IDA Foundation,2017,65,115,1,1.0,0.686461270982869,45.1
+76147,India,South-East Asia,Ethionamide,Direct from Mfg,2017,111,50,1,1.0,0.6744849759963201,41.4
+78908,Nepal,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,217,19,1,0.0,0.49409246264918066,16.6
+79107,Uzbekistan,Europe,Isoniazid,IDA Foundation,2017,107,69,1,1.0,0.666443389296268,32.0
+69186,Central African Republic,Africa,Protionamide,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.6561836075689323,31.5
+70972,Gambia,Africa,TB molecular diagnostics,"PPM, through IDA",2017,104,-38,0,0.0,0.4436477341020869,28.4
+71491,Sao Tome and Principe,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,71,47,1,1.0,0.6594836046879644,31.8
+71723,Morocco,Eastern Mediterranean,Pyrazinamide,IDA Foundation,2017,9,50,1,1.0,0.7011565090013411,32.2
+74350,Azerbaijan,Europe,Kanamycin,Direct from Mfg,2017,294,4,1,1.0,0.6290995445219305,15.9
+75285,Moldova,Europe,Cycloserine,IDA Foundation,2017,178,74,1,1.0,0.6578705114473594,21.7
+75812,Haiti,Americas,Ethionamide,Global Drug Facility (GDF),2017,277,32,1,1.0,0.629952677116725,19.5
+76081,Bolivia (Plurinational State),Americas,Cycloserine,IDA Foundation,2017,218,-2,0,1.0,0.648280449593188,21.2
+76247,Moldova,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,178,128,1,1.0,0.6436779671943518,22.5
+77870,Niger,Africa,Isoniazid,IMRES,2017,342,-181,0,1.0,0.6357625730105069,19.8
+77965,Angola,Africa,Ethionamide,IDA Foundation,2017,79,51,1,1.0,0.6718731190714202,50.3
+78046,Myanmar,South-East Asia,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,297,-143,0,1.0,0.5931158991589647,14.5
+79753,Moldova,Europe,Cycloserine,IDA Foundation,2018,180,-39,0,1.0,0.642396045353729,21.2
+80550,Djibouti,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,31,34,1,1.0,0.6401851770888622,32.1
+72176,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,70,3,1,1.0,0.6338786769266163,31.4
+73790,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2017,0,44,1,1.0,0.6436276262571589,44.4
+74365,Azerbaijan,Europe,Delamanid,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,17.4
+76464,Ethiopia,Africa,PAS Sodium,Global Drug Facility (GDF),2017,56,74,1,1.0,0.6653311643954606,77.8
+76853,Korea (Democratic Peoples Republic),South-East Asia,Amikacin,IDA Foundation,2017,155,105,1,1.0,0.666025559363924,27.3
+76857,Korea (Democratic Peoples Republic),South-East Asia,Pyrazinamide,IDA Foundation,2017,155,105,1,1.0,0.6646487937635086,23.7
+78403,Bangladesh,South-East Asia,Ethambutol,IDA Foundation,2017,216,22,1,1.0,0.6492561858596031,20.8
+80295,Eritrea,Africa,Pyrazinamide,IDA Foundation,2018,150,-16,0,1.0,0.6668918720971403,30.8
+70248,Not Defined,Multi-country grant,Cycloserine,Direct from Mfg,2017,16,0,0,1.0,0.640788388767188,44.5
+70274,Madagascar,Africa,Levofloxacin,Global Drug Facility (GDF),2017,126,13,1,1.0,0.506266464668112,13.1
+70391,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6469814476932565,33.0
+72447,Gambia,Africa,Isoniazid+Rifampicin - FDC,"PPM, through IDA",2017,196,0,0,0.0,0.4914769250102429,19.1
+72634,Kyrgyzstan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,78,103,1,1.0,0.6834878112899182,31.8
+73783,Not Defined,Multi-country grant,Moxifloxacin,Direct from Mfg,2017,0,35,1,1.0,0.6517047192872855,43.7
+76425,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.0
+76863,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+78691,Senegal,Africa,Bedaquiline,IDA Foundation,2018,126,0,0,1.0,0.6611113364439064,49.1
+70098,Nigeria,Africa,Ethambutol,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6517823312926561,32.2
+72636,Kyrgyzstan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,79,169,1,1.0,0.6866323892852387,41.4
+73657,Nigeria,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6665813078395992,42.6
+74378,Kazakhstan,Europe,Imipenem+Cilastatin inj,Direct from Mfg,2017,200,0,0,1.0,0.5239873192106801,10.9
+74737,Mozambique,Africa,Pyrazinamide,IDA Foundation,2017,58,0,0,1.0,0.6723423795746055,33.7
+77964,Angola,Africa,Cycloserine,IDA Foundation,2017,79,51,1,1.0,0.6718731190714202,47.8
+78165,Turkmenistan,Europe,Capreomycin,IDA Foundation,2017,362,-14,0,1.0,0.6497556835445328,21.7
+79158,Azerbaijan,Europe,Capreomycin,Direct from Mfg,2018,104,10,1,1.0,0.6635078989300632,46.8
+70216,Mozambique,Africa,Levofloxacin,IDA Foundation,2017,70,4,1,1.0,0.6679000735402395,52.9
+72131,Somalia,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,93,47,1,1.0,0.6686393726337855,47.4
+72174,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,73,3,1,1.0,0.6338786769266163,31.8
+72471,Gambia,Africa,Isoniazid,IDA Foundation,2017,34,0,0,0.0,0.45428931443970333,32.1
+73200,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,149,29,1,1.0,0.7117912782146754,40.6
+73784,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,0,44,1,1.0,0.6406989784014041,32.2
+76572,Ethiopia,Africa,Clofazimine,Global Drug Facility (GDF),2017,46,17,1,1.0,0.6580781691549111,68.4
+76753,Burkina Faso,Africa,Cycloserine,Global Drug Facility (GDF),2017,263,21,1,1.0,0.6307265181998318,19.5
+70214,Mozambique,Africa,Capreomycin,IDA Foundation,2017,70,4,1,1.0,0.6664946380071862,47.4
+71452,Sao Tome and Principe,Africa,Amikacin,IDA Foundation,2017,111,-7,0,1.0,0.6605958295887718,31.4
+73731,Kosovo,Europe,Moxifloxacin,IDA Foundation,2017,268,19,1,0.0,0.3884271865300823,-45.5
+74144,Myanmar,South-East Asia,Amikacin,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.569738251505448,17.0
+74153,Myanmar,South-East Asia,Clofazimine,Global Drug Facility (GDF),2017,202,-102,0,1.0,0.5474693683951882,17.0
+74344,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2017,292,3,1,1.0,0.6326832481934819,14.7
+74383,Kazakhstan,Europe,Delamanid,Direct from Mfg,2017,200,0,0,1.0,0.5131238221804432,10.1
+77557,Côte d'Ivoire,Africa,Isoniazid,IDA Foundation,2018,101,10,1,1.0,0.677365875380553,47.1
+79519,Armenia,Europe,Rifampicin,IDA Foundation,2018,4,47,1,1.0,0.5193865242583893,31.5
+69712,Gambia,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,21,0,0,0.0,0.43738068347704967,31.7
+73809,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2017,0,57,1,1.0,0.6529034321605827,45.5
+74526,South Sudan,Africa,Streptomycin,Direct from Mfg,2017,165,22,1,1.0,0.6434004290171298,17.4
+76446,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6638686844088842,101.0
+80510,Guatemala,Americas,Kanamycin,Global Drug Facility (GDF),2018,40,0,0,1.0,0.6600214436701821,32.7
+69445,Armenia,Europe,Pyrazinamide,IDA Foundation,2017,65,0,0,0.0,0.49610235230662314,32.7
+71121,Tajikistan,Europe,PAS Sodium,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6762178676765607,31.6
+71724,Morocco,Eastern Mediterranean,Cycloserine,IDA Foundation,2017,9,50,1,1.0,0.7000842034471559,32.8
+73658,Nigeria,Africa,Cycloserine,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6649133344631166,42.6
+79608,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,351,160,1,1.0,0.6436806579296986,22.4
+79903,Western Asia,Multi-country grant,Streptomycin,IDA Foundation,2017,97,78,1,1.0,0.6650379537632146,31.5
+73656,Nigeria,Africa,Protionamide,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6601999643847488,41.6
+74160,Myanmar,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,229,-19,0,1.0,0.5677673574250119,16.5
+74808,Mozambique,Africa,Ethambutol,IDA Foundation,2017,53,0,0,1.0,0.670674406198123,45.4
+76945,Afghanistan,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,113,13,1,1.0,0.6579324334111986,46.1
+77990,Turkmenistan,Europe,Clofazimine,IDA Foundation,2017,94,65,1,1.0,0.6668779399609237,33.0
+78047,Myanmar,South-East Asia,TB Cat. I+III Patient Kit A,Direct from Mfg,2018,297,-126,0,1.0,0.5978431551226038,16.5
+78505,Sudan,Eastern Mediterranean,Isoniazid,Direct from Mfg,2018,103,40,1,1.0,0.665385093151578,36.0
+79084,Uzbekistan,Europe,Isoniazid,IDA Foundation,2017,110,-27,0,1.0,0.6718731190714202,49.8
+79312,Pakistan,Eastern Mediterranean,Levofloxacin,Global Drug Facility (GDF),2017,216,90,1,1.0,0.6424475893387979,21.2
+70270,Madagascar,Africa,Ethambutol,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5186376526551298,10.7
+70370,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2017,61,-6,0,1.0,0.6502821746566785,28.0
+71680,Moldova,Europe,Cycloserine,IDA Foundation,2017,151,65,1,1.0,0.6688324714725051,39.3
+72810,Burundi,Africa,Clofazimine,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6670723572097272,24.3
+76609,Chad,Africa,Streptomycin,Global Drug Facility (GDF),2017,108,107,1,1.0,0.6580781691549111,31.6
+76714,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,97,-5,0,1.0,0.6186852078320294,31.5
+78308,Moldova,Europe,Bedaquiline,IDA Foundation,2018,142,0,0,1.0,0.6631960190375968,30.9
+79886,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2017,47,12,1,1.0,0.666443389296268,31.8
+70585,Gambia,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,37,0,0,0.0,0.43459755361302077,31.5
+71684,Moldova,Europe,Delamanid,IDA Foundation,2017,151,65,1,1.0,0.6615753104551106,30.9
+73699,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,630,-381,0,1.0,0.5382400642501171,14.4
+74023,Zimbabwe,Africa,Kanamycin,Global Drug Facility (GDF),2017,42,0,0,1.0,0.671283799061893,47.9
+75218,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,110,0,0,1.0,0.6707608941706128,48.0
+75862,Kazakhstan,Europe,Clofazimine,Direct from Mfg,2018,56,0,0,1.0,0.5546909531341753,27.1
+77027,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,276,65,1,1.0,0.6436806579296986,22.5
+78007,Turkmenistan,Europe,Cycloserine,IDA Foundation,2017,107,72,1,1.0,0.6786302749503663,45.7
+78692,Senegal,Africa,Clofazimine,IDA Foundation,2018,126,0,0,1.0,0.6627320450263926,49.1
+79540,Chad,Africa,Kanamycin,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6363983427239533,20.9
+79544,Chad,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6398363175792883,20.9
+71118,Tajikistan,Europe,Ethambutol,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6745257958226133,32.0
+71759,Mongolia,Western Pacific,Bedaquiline,Global Drug Facility (GDF),2017,196,1,1,1.0,0.6213010118598652,19.7
+73201,Kyrgyzstan,Europe,Delamanid,IDA Foundation,2017,149,29,1,1.0,0.6906823156840091,30.9
+74480,Cambodia,Western Pacific,Moxifloxacin,IDA Foundation,2017,59,6,1,1.0,0.6924607137937956,35.0
+75091,Somalia,Eastern Mediterranean,Protionamide,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6186208404939212,30.9
+76431,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.0
+76620,Chad,Africa,Kanamycin,Global Drug Facility (GDF),2017,108,36,1,1.0,0.6580781691549111,31.6
+77995,Turkmenistan,Europe,Moxifloxacin,IDA Foundation,2017,94,65,1,1.0,0.6682833754939771,33.0
+79550,Philippines,Western Pacific,Isoniazid,Direct from Mfg,2018,45,0,0,1.0,0.6675938723093117,32.3
+80512,Guatemala,Americas,Protionamide,Global Drug Facility (GDF),2018,40,0,0,1.0,0.6598443901667854,31.3
+74376,Kazakhstan,Europe,Levofloxacin,Direct from Mfg,2017,200,0,0,1.0,0.529201344051193,10.0
+75099,Somalia,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,514,-370,0,1.0,0.6254640681520542,17.7
+76885,Armenia,Europe,Clarithromycin,IDA Foundation,2017,157,24,1,1.0,0.5366776957259325,23.7
+71675,Moldova,Europe,Cycloserine,IDA Foundation,2017,151,65,1,1.0,0.6646014545706501,30.9
+71770,Guinea-Bissau,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,57,120,1,1.0,0.6594836046879644,31.8
+71836,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,148,0,0,1.0,0.6511427181246835,30.9
+71906,Djibouti,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,156,-3,0,1.0,0.6433441365972994,22.8
+72813,Burundi,Africa,Ethambutol,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6684777927427805,24.7
+74174,Myanmar,South-East Asia,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,229,2,1,1.0,0.5564315133174348,22.6
+76467,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,178,20,1,1.0,0.6550870736402944,33.0
+80381,Philippines,Western Pacific,Moxifloxacin,Direct from Mfg,2018,40,0,0,1.0,0.6661313923227353,46.9
+71127,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,120,-36,0,1.0,0.5844021809354695,26.9
+71908,Djibouti,Eastern Mediterranean,TB testing consumables/test kits,Direct from Mfg,2017,91,1,1,1.0,0.6127744928275867,31.8
+73874,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,180,-106,0,1.0,0.633235757472966,21.4
+74148,Myanmar,South-East Asia,Clofazimine,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.5474693683951882,17.0
+75821,Haiti,Americas,Ethionamide,Global Drug Facility (GDF),2017,149,0,0,1.0,0.6655891357661349,39.8
+76087,Bolivia (Plurinational State),Americas,Levofloxacin,IDA Foundation,2017,218,-2,0,1.0,0.653203721159519,21.2
+76158,India,South-East Asia,Pyrazinamide,Direct from Mfg,2017,111,75,1,1.0,0.6803839662746576,54.7
+76665,Kyrgyzstan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,180,99,1,1.0,0.6387420344812502,22.5
+76729,Morocco,Eastern Mediterranean,Bedaquiline,IDA Foundation,2018,21,85,1,1.0,0.70717986969032,32.4
+77160,Moldova,Europe,Levofloxacin,IDA Foundation,2018,112,42,1,1.0,0.6707069856488206,45.6
+77698,Madagascar,Africa,Isoniazid,Global Drug Facility (GDF),2018,174,-21,0,0.0,0.49928214002124516,-5.6
+78684,Guatemala,Americas,Linezolid,Global Drug Facility (GDF),2018,0,20,1,1.0,0.6487561871771165,31.5
+70094,Nigeria,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,25,-10,0,1.0,0.6534503046691386,32.2
+71761,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,128,0,0,1.0,0.6415509647962663,31.5
+71918,Pakistan,Eastern Mediterranean,Isoniazid+Pyrazinamide+Rifampicin - FDC,Global Drug Facility (GDF),2017,168,45,1,1.0,0.6548067094082148,23.3
+72838,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,208,1,1,1.0,0.6557275617543133,20.8
+73851,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.3932825153804605,31.7
+74004,Zimbabwe,Africa,TB molecular diagnostics,"PPM, through IDA",2017,59,0,0,1.0,0.6892269844013985,39.8
+78322,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,132,-4,0,1.0,0.6120996025224607,31.1
+79852,Yemen,Eastern Mediterranean,Rifampicin,IDA Foundation,2018,100,10,1,1.0,0.6605958295887718,47.4
+69667,Gambia,Africa,Cycloserine,IDA Foundation,2017,10,0,0,0.0,0.43759440160800406,31.5
+69862,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+73894,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,190,77,1,1.0,0.6411789739336095,15.9
+76433,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6608239454319862,77.5
+76440,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6622293809650396,77.5
+77532,Mozambique,Africa,Protionamide,IDA Foundation,2017,122,162,1,1.0,0.670674406198123,42.4
+79078,Uzbekistan,Europe,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,130,-28,0,1.0,0.6718731190714202,43.6
+72015,Central African Republic,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,151,9,1,1.0,0.661398677258046,41.4
+76430,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.1
+77336,Sao Tome and Principe,Africa,TB molecular diagnostics,Other n/s,2018,98,-1,0,1.0,0.6518521709994037,27.9
+77528,Mozambique,Africa,Ethambutol,IDA Foundation,2017,122,162,1,1.0,0.6688283800945223,32.2
+77885,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2018,28,0,0,1.0,0.6424563621436706,46.6
+79500,Armenia,Europe,Levofloxacin,IDA Foundation,2017,338,6,1,1.0,0.5726408530871939,20.7
+69623,Sudan,Eastern Mediterranean,Bedaquiline,Direct from Mfg,2017,36,28,1,1.0,0.6590589519170065,35.2
+73907,Bangladesh,South-East Asia,Cycloserine,Direct from Mfg,2017,204,97,1,1.0,0.646440640775624,15.6
+74729,Mozambique,Africa,Ethambutol,IDA Foundation,2017,86,0,0,1.0,0.6739708672968739,33.7
+74804,Djibouti,Eastern Mediterranean,Moxifloxacin,Global Drug Facility (GDF),2017,40,38,1,1.0,0.6359786824154638,31.5
+75642,Uzbekistan,Europe,Delamanid,IDA Foundation,2017,145,69,1,1.0,0.6575696854732324,31.6
+76789,Mali,Africa,Pyrazinamide,IDA Foundation,2017,384,-363,0,1.0,0.6384127554344526,19.9
+79277,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,196,0,0,1.0,0.6026633929868274,19.7
+80021,Paraguay,Americas,TB molecular diagnostics,Direct from Mfg,2018,52,3,1,1.0,0.6542414658663831,28.3
+80382,Pakistan,Eastern Mediterranean,Ethambutol,Global Drug Facility (GDF),2018,193,25,1,1.0,0.6265918316491247,21.8
+69687,Gambia,Africa,Ethionamide,IDA Foundation,2017,6,0,0,0.0,0.43759440160800406,31.5
+69716,Gambia,Africa,Pyrazinamide,IDA Foundation,2017,30,0,0,0.0,0.4311296263091023,32.2
+69864,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+71600,Romania,Europe,Clofazimine,IDA Foundation,2017,75,3,1,1.0,0.6624390684948497,31.8
+72632,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,139,65,1,1.0,0.6965340411683503,38.4
+73509,Nigeria,Africa,Levofloxacin,Global Drug Facility (GDF),2017,78,102,1,1.0,0.6637146215898194,44.5
+73816,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,0,32,1,1.0,0.6529034321605827,45.5
+76567,Ethiopia,Africa,Linezolid,Global Drug Facility (GDF),2017,161,16,1,1.0,0.6550870736402944,33.0
+76876,Armenia,Europe,Cycloserine,IDA Foundation,2017,157,24,1,1.0,0.5304571958688628,23.9
+79920,Philippines,Western Pacific,Kanamycin,Direct from Mfg,2018,66,0,0,1.0,0.6689696386860058,47.7
+68789,Moldova,Europe,TB molecular diagnostics,Direct from Mfg,2017,48,-5,0,1.0,0.6598677994307475,28.2
+72629,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,139,60,1,1.0,0.7114525701924878,30.8
+73913,Bangladesh,South-East Asia,Pyrazinamide,Direct from Mfg,2017,204,97,1,1.0,0.646900720704646,15.9
+74370,Azerbaijan,Europe,Linezolid,Direct from Mfg,2017,196,2,1,1.0,0.6317553067216749,16.9
+76469,Ethiopia,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,170,-32,0,1.0,0.6550501611919309,36.0
+77559,Côte d'Ivoire,Africa,Moxifloxacin,IDA Foundation,2017,69,145,1,1.0,0.678334390193255,42.5
+78415,Bangladesh,South-East Asia,PAS Sodium,IDA Foundation,2017,178,-2,0,1.0,0.677993767112328,20.9
+70008,Bhutan,South-East Asia,Ethionamide,Global Drug Facility (GDF),2017,32,28,1,1.0,0.6545434645401772,31.7
+70107,Nigeria,Africa,Levofloxacin,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6637146215898194,44.9
+74021,Zimbabwe,Africa,Ethambutol,Global Drug Facility (GDF),2017,42,0,0,1.0,0.6786959114730777,32.1
+74727,Mozambique,Africa,Cycloserine,IDA Foundation,2017,86,0,0,1.0,0.6751695801701711,47.1
+77886,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2018,28,0,0,1.0,0.640788388767188,47.5
+78786,Americas,Multi-country grant,TB molecular diagnostics,Global Drug Facility (GDF),2017,77,0,0,1.0,0.6518521709994037,28.5
+79284,Pakistan,Eastern Mediterranean,Delamanid,Global Drug Facility (GDF),2017,163,69,1,1.0,0.6514641995972309,21.0
+79982,Kazakhstan,Europe,Protionamide,IDA Foundation,2018,18,0,0,1.0,0.589052143993142,35.2
+80408,Western Asia,Multi-country grant,PAS Sodium,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+69682,Gambia,Africa,Cycloserine,IDA Foundation,2017,6,0,0,0.0,0.43759440160800406,31.5
+70371,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2017,42,43,1,1.0,0.6340228051349911,27.2
+70587,Gambia,Africa,Ethambutol,IDA Foundation,2017,37,0,0,0.0,0.43459755361302077,31.6
+73852,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.3698787483584589,31.5
+74026,Zimbabwe,Africa,Isoniazid,Global Drug Facility (GDF),2017,42,0,0,1.0,0.6786959114730777,32.1
+74210,Tanzania (United Republic),Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,144,-7,0,1.0,0.6439387071317212,31.6
+75087,Somalia,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6280905466922633,30.8
+75828,Haiti,Americas,TB molecular diagnostics,Global Drug Facility (GDF),2017,176,0,0,1.0,0.6438659195037004,20.2
+76458,Ethiopia,Africa,Levofloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6582236815842992,72.0
+78247,Turkmenistan,Europe,Isoniazid,Direct from Mfg,2018,163,3,1,1.0,0.644877752138941,17.6
+78682,Guatemala,Americas,Clofazimine,Global Drug Facility (GDF),2018,0,20,1,1.0,0.6487561871771165,31.5
+79161,Azerbaijan,Europe,Cycloserine,Direct from Mfg,2018,104,10,1,1.0,0.6618685954862187,32.0
+76635,Gambia,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,29,0,0,0.0,0.45428931443970333,31.3
+76725,Morocco,Eastern Mediterranean,Isoniazid,IDA Foundation,2018,21,85,1,1.0,0.7032395382943954,33.1
+77501,Sao Tome and Principe,Africa,Clofazimine,Global Drug Facility (GDF),2018,152,-49,0,1.0,0.6564574605724249,22.8
+77874,Niger,Africa,Isoniazid,IMRES,2017,212,18,1,1.0,0.6378710427307134,20.2
+78510,Sudan,Eastern Mediterranean,Pyrazinamide,Direct from Mfg,2018,103,40,1,1.0,0.6642752887502827,35.3
+79013,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2018,21,0,0,1.0,0.6517047192872855,43.7
+79069,Uzbekistan,Europe,Clofazimine,IDA Foundation,2017,293,9,1,1.0,0.6349747805791176,22.0
+80405,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+69145,Afghanistan,Eastern Mediterranean,TB testing consumables/test kits,Direct from Mfg,2017,89,20,1,1.0,0.6269636094823567,32.0
+70596,Gambia,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,27,0,0,0.0,0.4399793924062582,32.2
+72159,Mali,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,9,2,1,1.0,0.6385859728480793,29.1
+74006,Zimbabwe,Africa,TB molecular diagnostics,"PPM, through IDA",2017,21,0,0,1.0,0.6723816901998431,29.4
+74382,Kazakhstan,Europe,Ethambutol,Direct from Mfg,2017,200,0,0,1.0,0.5273237424155004,10.4
+75410,Nigeria,Africa,TB Cat. I+III Patient Kit A,Direct from Mfg,2017,177,0,0,1.0,0.6366439875639014,34.6
+78306,Turkmenistan,Europe,Protionamide,Direct from Mfg,2017,433,14,1,1.0,0.615008402009046,15.7
+78516,Kazakhstan,Europe,Ethambutol,IDA Foundation,2018,13,1,1,1.0,0.5933438870882956,27.0
+78697,Senegal,Africa,Kanamycin,IDA Foundation,2018,126,0,0,1.0,0.6627320450263926,49.1
+76429,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.0
+76571,Ethiopia,Africa,TB Cat. I+III Patient Kit A,Direct from Mfg,2017,38,152,1,1.0,0.670188808590678,62.6
+77500,Sao Tome and Principe,Africa,Ethionamide,Global Drug Facility (GDF),2018,152,-49,0,1.0,0.6578628961054783,22.8
+79896,Western Asia,Multi-country grant,Isoniazid,IDA Foundation,2017,79,8,1,1.0,0.666443389296268,32.5
+69669,Gambia,Africa,Levofloxacin,IDA Foundation,2017,10,0,0,0.0,0.43701300625916684,32.2
+71722,Morocco,Eastern Mediterranean,Ethionamide,IDA Foundation,2017,9,50,1,1.0,0.6990293511264808,32.8
+72727,Pakistan,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,281,58,1,1.0,0.6490608546421022,21.6
+74405,Kazakhstan,Europe,Amikacin,IDA Foundation,2018,24,0,0,1.0,0.5638059787060616,27.5
+75861,Kazakhstan,Europe,Imipenem+Cilastatin inj,Direct from Mfg,2018,56,0,0,1.0,0.5498884602453484,39.9
+76641,Myanmar,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,229,78,1,1.0,0.5777302227538407,16.4
+76877,Armenia,Europe,Kanamycin,IDA Foundation,2017,157,24,1,1.0,0.5369789349992975,23.9
+77574,Kenya,Africa,Levofloxacin,Global Drug Facility (GDF),2017,0,25,1,1.0,0.653335170919685,54.0
+77940,Kazakhstan,Europe,TB molecular diagnostics,Direct from Mfg,2017,186,-1,0,0.0,0.4925471322537013,13.7
+79428,Sudan,Eastern Mediterranean,Isoniazid,Direct from Mfg,2018,137,75,1,1.0,0.6677700839498322,33.4
+79537,Guinea-Bissau,Africa,TB molecular diagnostics,UNICEF Supply Division,2018,53,-10,0,1.0,0.6502314624169176,28.2
+70240,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,19,0,0,1.0,0.640788388767188,46.0
+71455,Sao Tome and Principe,Africa,Levofloxacin,IDA Foundation,2017,111,-7,0,1.0,0.6605958295887718,31.4
+73313,Kyrgyzstan,Europe,Isoniazid,Direct from Mfg,2017,76,20,1,1.0,0.7012103653789278,32.3
+77620,Malawi,Africa,Rifabutin,Global Drug Facility (GDF),2018,129,-43,0,1.0,0.6459145801065268,31.5
+78011,Turkmenistan,Europe,Protionamide,IDA Foundation,2017,107,72,1,1.0,0.6786302749503663,46.3
+69185,Paraguay,Americas,TB molecular diagnostics,Direct from Mfg,2017,38,0,0,1.0,0.6497071835869929,27.3
+72815,Burundi,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6701457661192631,24.2
+73998,Zimbabwe,Africa,TB molecular diagnostics,"PPM, through IDA",2017,18,-2,0,1.0,0.6762127321721174,27.6
+76516,Ethiopia,Africa,Isoniazid,Global Drug Facility (GDF),2017,68,107,1,1.0,0.6740573552693637,89.0
+77558,Côte d'Ivoire,Africa,Kanamycin,IDA Foundation,2017,69,145,1,1.0,0.6754791396680941,45.6
+78196,Niger,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Other n/s,2018,34,59,1,1.0,0.6654433865654267,32.4
+79853,Yemen,Eastern Mediterranean,Streptomycin,IDA Foundation,2018,100,10,1,1.0,0.6575696854732324,47.9
+74738,Mozambique,Africa,Levofloxacin,IDA Foundation,2017,58,0,0,1.0,0.6718731190714202,52.2
+74739,Mozambique,Africa,Protionamide,IDA Foundation,2017,58,0,0,1.0,0.6718731190714202,47.0
+75033,Kyrgyzstan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,180,61,1,1.0,0.625659071486135,22.9
+75765,Haiti,Americas,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,277,33,1,1.0,0.6245384775048782,19.9
+79098,Uzbekistan,Europe,Linezolid,IDA Foundation,2017,149,-13,0,1.0,0.6704676835383668,43.1
+79538,Chad,Africa,Ethambutol,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6363983427239533,20.9
+70115,Nigeria,Africa,Levofloxacin,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6618685954862187,32.2
+70128,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,150,0,0,1.0,0.572217345800499,30.9
+70252,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2017,16,0,0,1.0,0.6271784994749562,31.5
+75095,Somalia,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6207300621659385,30.9
+76726,Morocco,Eastern Mediterranean,Kanamycin,IDA Foundation,2018,21,85,1,1.0,0.6969566857118589,34.6
+76740,Burkina Faso,Africa,Isoniazid,Global Drug Facility (GDF),2017,156,36,1,1.0,0.6637146215898194,26.0
+79501,Armenia,Europe,Levofloxacin,IDA Foundation,2017,338,6,1,1.0,0.5702558622889397,20.7
+79851,Yemen,Eastern Mediterranean,Isoniazid,IDA Foundation,2018,100,10,1,1.0,0.6605958295887718,48.1
+73914,Bangladesh,South-East Asia,Moxifloxacin,Direct from Mfg,2017,204,97,1,1.0,0.6449275262796087,16.0
+76956,Pakistan,Eastern Mediterranean,Streptomycin,Global Drug Facility (GDF),2017,170,121,1,1.0,0.6550479032687824,21.7
+79313,Pakistan,Eastern Mediterranean,PAS Sodium,Global Drug Facility (GDF),2017,216,90,1,1.0,0.6424475893387979,21.2
+79770,Bulgaria,Europe,Clofazimine,IDA Foundation,2018,40,0,0,0.0,0.39075788980315507,31.3
+80058,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,21,0,0,1.0,0.6167290089641332,31.5
+80377,Pakistan,Eastern Mediterranean,Levofloxacin,Global Drug Facility (GDF),2018,234,5,1,1.0,0.6352437583531461,21.5
+70111,Nigeria,Africa,Cycloserine,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6649133344631166,47.8
+70387,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6481222627630623,32.7
+71599,Romania,Europe,Clofazimine,IDA Foundation,2017,114,3,1,1.0,0.6640597770773359,31.6
+71725,Morocco,Eastern Mediterranean,Levofloxacin,IDA Foundation,2017,9,50,1,1.0,0.7011565090013411,31.9
+71734,South Sudan,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,167,9,1,1.0,0.643669711778501,16.1
+71780,Guinea-Bissau,Africa,Levofloxacin,IDA Foundation,2017,85,14,1,1.0,0.6616822684953063,32.2
+72633,Kyrgyzstan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,139,65,1,1.0,0.6866323892852387,39.9
+73673,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6594836046879644,30.8
+76451,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6640754070686404,96.5
+76518,Ethiopia,Africa,Isoniazid,Direct from Mfg,2017,68,145,1,1.0,0.6730236020844639,62.4
+76865,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+77869,Sudan,Eastern Mediterranean,Streptomycin,Direct from Mfg,2018,122,18,1,1.0,0.6682106745203796,36.3
+79870,Western Asia,Multi-country grant,Linezolid,IDA Foundation,2018,0,59,1,1.0,0.6514891206604101,31.5
+80220,Eritrea,Africa,TB testing consumables/test kits,Direct from Mfg,2018,70,-13,0,1.0,0.6385067460585022,31.8
+80401,Western Asia,Multi-country grant,Amikacin,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+68898,Sudan,Eastern Mediterranean,Cycloserine,Direct from Mfg,2017,36,28,1,1.0,0.6663161129344009,43.7
+70046,Bhutan,South-East Asia,Levofloxacin,Global Drug Facility (GDF),2017,105,6,1,1.0,0.6655891357661349,44.4
+71492,Sao Tome and Principe,Africa,Ethambutol,Direct from Mfg,2017,71,47,1,1.0,0.6578628961054783,32.5
+72631,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,139,65,1,1.0,0.7074479873460576,30.9
+73112,Armenia,Europe,Ethambutol,IDA Foundation,2017,200,-23,0,1.0,0.5322102903019235,20.5
+73855,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.38341055517057737,31.0
+75204,Nigeria,Africa,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,184,-1,0,1.0,0.6409900541066389,35.5
+76428,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6568182460512458,77.5
+76577,Ethiopia,Africa,Isoniazid,Global Drug Facility (GDF),2017,115,40,1,1.0,0.6594836046879644,63.6
+78166,Turkmenistan,Europe,Kanamycin,IDA Foundation,2017,362,-14,0,1.0,0.6461719798729815,20.3
+79653,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2018,226,0,0,1.0,0.5643603817783472,20.7
+71128,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,120,-36,0,1.0,0.5903642405560657,27.7
+72470,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6245477850112852,19.0
+73389,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2017,208,0,0,1.0,0.5601867732822812,20.8
+74233,Eritrea,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,54,80,1,1.0,0.6710615284816934,42.8
+74411,Kazakhstan,Europe,Moxifloxacin,IDA Foundation,2018,24,0,0,1.0,0.5677581049503724,27.4
+76102,India,South-East Asia,TB India PC31,Direct from Mfg,2017,111,50,1,1.0,0.6774439131943878,41.2
+76447,Ethiopia,Africa,Cycloserine,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6640754070686404,97.7
+77556,Côte d'Ivoire,Africa,Isoniazid,IDA Foundation,2017,139,33,1,1.0,0.6810373719054308,30.6
+77612,Kenya,Africa,Pyrazinamide,Global Drug Facility (GDF),2018,17,74,1,1.0,0.659555835747309,41.0
+78022,Not Defined,Multi-country grant,Ethambutol,Direct from Mfg,2018,33,0,0,1.0,0.6435495220147092,46.6
+78248,Turkmenistan,Europe,Ethambutol,Direct from Mfg,2018,163,3,1,1.0,0.6365463226714183,16.1
+78366,Indonesia,South-East Asia,TB testing consumables/test kits,"PPM, through IDA",2017,110,-12,0,1.0,0.5461311810405683,31.6
+71687,Romania,Europe,Levofloxacin,IDA Foundation,2017,164,9,1,1.0,0.6554198485769182,25.3
+71817,Romania,Europe,Moxifloxacin,IDA Foundation,2017,173,9,1,1.0,0.6482283658935204,25.7
+74865,Benin,Africa,TB molecular diagnostics,Centrale d'Achat des Médicaments Essentiels Génériques (CAMEG),2017,65,0,0,1.0,0.6539766292092913,27.6
+76408,Gambia,Africa,TB molecular diagnostics,"PPM, through IDA",2017,21,0,0,0.0,0.4105453940498287,27.7
+69134,Central African Republic,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.6578515809454148,32.2
+69571,Azerbaijan,Europe,Protionamide,Direct from Mfg,2017,148,17,1,1.0,0.6766510694654269,42.4
+71763,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,128,0,0,1.0,0.6404645258897318,31.5
+73093,Côte d'Ivoire,Africa,Isoniazid,IDA Foundation,2017,194,1,1,1.0,0.6527782206891033,20.5
+74265,Morocco,Eastern Mediterranean,Clofazimine,IDA Foundation,2017,141,8,1,1.0,0.7065272915172571,30.9
+77699,Madagascar,Africa,Kanamycin,Global Drug Facility (GDF),2018,174,-21,0,1.0,0.5065562407052513,-0.5
+79347,Kazakhstan,Europe,Clofazimine,IDA Foundation,2018,9,1,1,1.0,0.5694848051840629,26.1
+73858,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.38533537210585683,31.3
+73958,Guatemala,Americas,Levofloxacin,Global Drug Facility (GDF),2017,38,-38,0,1.0,0.6673718681673914,44.9
+74248,Papua New Guinea,Western Pacific,Pyrazinamide,Global Drug Facility (GDF),2017,109,10,1,1.0,0.6669991377719432,31.5
+74744,Mozambique,Africa,Isoniazid,IDA Foundation,2017,81,0,0,1.0,0.6751695801701711,50.3
+75859,Kazakhstan,Europe,Moxifloxacin,Direct from Mfg,2018,56,0,0,1.0,0.5797432961930572,27.4
+76101,India,South-East Asia,TB India PC26,Direct from Mfg,2017,111,75,1,1.0,0.6799147057714723,57.8
+76150,India,South-East Asia,Levofloxacin,Direct from Mfg,2017,142,30,1,1.0,0.6787159928981751,53.2
+76715,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,97,-5,0,1.0,0.6205179527029967,31.5
+79187,Azerbaijan,Europe,Delamanid,Direct from Mfg,2018,66,1,1,1.0,0.6564574605724249,31.8
+71123,Tajikistan,Europe,Pyrazinamide,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6781061919966423,44.2
+71681,Moldova,Europe,Moxifloxacin,IDA Foundation,2017,151,65,1,1.0,0.6646014545706501,30.9
+71777,Guinea-Bissau,Africa,Cycloserine,IDA Foundation,2017,85,14,1,1.0,0.6605958295887718,31.8
+73226,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,109,-50,0,1.0,0.6149830322404083,31.5
+76084,Bolivia (Plurinational State),Americas,Kanamycin,IDA Foundation,2017,218,-2,0,1.0,0.653203721159519,21.2
+76887,Armenia,Europe,Amikacin,IDA Foundation,2017,157,24,1,1.0,0.5390984109755951,23.7
+77486,Myanmar,South-East Asia,TB testing consumables/test kits,Direct from Mfg,2018,66,-29,0,1.0,0.6258122987235029,30.8
+78966,Nepal,South-East Asia,Clofazimine,Global Drug Facility (GDF),2017,185,-1,0,1.0,0.6059987351286097,21.9
+70639,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,59,84,1,1.0,0.6617636629124828,31.3
+71816,Romania,Europe,Cycloserine,IDA Foundation,2017,173,9,1,1.0,0.653034857778664,25.7
+73908,Bangladesh,South-East Asia,Ethionamide,Direct from Mfg,2017,204,97,1,1.0,0.6413752812984997,15.6
+74246,Georgia,Europe,TB molecular diagnostics,Direct from Mfg,2017,35,-6,0,1.0,0.6444532910103549,27.2
+74356,Azerbaijan,Europe,Amikacin,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,17.4
+75779,Azerbaijan,Europe,Linezolid,Direct from Mfg,2017,253,1,1,1.0,0.6317553067216749,17.7
+78412,Bangladesh,South-East Asia,Isoniazid,IDA Foundation,2017,178,-2,0,1.0,0.6783980108944561,20.9
+78560,Zanzibar,Africa,TB molecular diagnostics,"PPM, through IDA",2017,148,2,1,1.0,0.6483505968695512,26.7
+79337,Pakistan,Eastern Mediterranean,Moxifloxacin,Global Drug Facility (GDF),2017,143,117,1,1.0,0.6657284205787349,42.1
+79895,Western Asia,Multi-country grant,Ethambutol,IDA Foundation,2017,79,8,1,1.0,0.6675298282028025,31.8
+80549,Djibouti,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,31,34,1,1.0,0.6398620989118011,32.1
+71679,Moldova,Europe,Capreomycin,IDA Foundation,2017,151,65,1,1.0,0.668625748812749,42.3
+72465,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6207137358756399,19.7
+73391,Afghanistan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,75,0,0,1.0,0.6315916113581729,27.5
+77560,Côte d'Ivoire,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,194,2,1,1.0,0.6553185639558807,19.0
+70006,Bhutan,South-East Asia,Cycloserine,Global Drug Facility (GDF),2017,32,28,1,1.0,0.6591445606517823,31.7
+75791,Tajikistan,Europe,Pyrazinamide,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6492248864430852,20.0
+78167,Turkmenistan,Europe,Cycloserine,IDA Foundation,2017,362,-14,0,1.0,0.6497556835445328,20.7
+78171,Turkmenistan,Europe,Pyrazinamide,IDA Foundation,2017,362,-14,0,1.0,0.6519949455265706,20.3
+79869,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2018,0,59,1,1.0,0.6512738476109773,31.9
+74357,Azerbaijan,Europe,Clofazimine,Direct from Mfg,2017,174,2,1,1.0,0.6469841326886812,17.4
+76146,India,South-East Asia,Ethambutol,Direct from Mfg,2017,203,25,1,1.0,0.6059465804221439,2.0
+77456,Viet Nam,Western Pacific,Bedaquiline,Global Drug Facility (GDF),2017,152,169,1,1.0,0.6769270875040693,23.0
+79862,Western Asia,Multi-country grant,Amikacin,IDA Foundation,2018,0,59,1,1.0,0.6512738476109773,31.9
+69569,Azerbaijan,Europe,Cycloserine,Direct from Mfg,2017,148,17,1,1.0,0.6766510694654269,42.8
+70875,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,79,-1,0,1.0,0.7063615484395231,31.8
+75414,Nigeria,Africa,Ethambutol,Global Drug Facility (GDF),2017,62,0,0,1.0,0.6515559424513054,31.8
+76718,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,248,-14,0,1.0,0.5873241172621102,17.3
+70014,Bhutan,South-East Asia,PAS Sodium,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.6578756794228797,31.5
+70044,Bhutan,South-East Asia,Ethionamide,Global Drug Facility (GDF),2017,105,6,1,1.0,0.6637431096625341,32.3
+72627,Kyrgyzstan,Europe,Moxifloxacin,IDA Foundation,2017,139,60,1,1.0,0.6932861296660271,30.9
+73910,Bangladesh,South-East Asia,Levofloxacin,Direct from Mfg,2017,204,97,1,1.0,0.6449275262796087,15.1
+74197,Moldova,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,242,116,1,1.0,0.6218816172822106,20.7
+74205,Moldova,Europe,TB testing consumables/test kits,Direct from Mfg,2017,62,57,1,1.0,0.620563032032599,31.6
+74521,Bangladesh,South-East Asia,Ethambutol,IDA Foundation,2017,142,79,1,1.0,0.6907766640089185,31.6
+75857,Kazakhstan,Europe,Ethambutol,Direct from Mfg,2018,56,0,0,1.0,0.5407141032491631,27.2
+76613,Chad,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,Global Drug Facility (GDF),2017,113,107,1,1.0,0.6618685954862187,32.0
+77948,Angola,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,0,0,0,1.0,0.6601988001449312,47.6
+78019,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2018,33,0,0,1.0,0.6456587436867265,45.9
+79301,Pakistan,Eastern Mediterranean,Ethionamide,Global Drug Facility (GDF),2017,208,60,1,1.0,0.6424475893387979,22.2
+79898,Western Asia,Multi-country grant,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,97,78,1,1.0,0.6718731190714202,47.1
+80315,Côte d'Ivoire,Africa,PAS Sodium,IDA Foundation,2018,73,83,1,1.0,0.6682039083836725,31.8
+70823,Benin,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,29,1,1,1.0,0.6431704180375667,27.9
+72178,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,28,8,1,1.0,0.633612448092277,31.5
+73825,Bulgaria,Europe,PAS Sodium,IDA Foundation,2017,0,0,0,0.0,0.4133566157101918,44.0
+74360,Azerbaijan,Europe,Linezolid,Direct from Mfg,2017,174,2,1,1.0,0.6457854198153841,17.4
+74374,Kazakhstan,Europe,Capreomycin,Direct from Mfg,2017,200,0,0,1.0,0.5381007972653471,9.9
+74519,Bangladesh,South-East Asia,Kanamycin,IDA Foundation,2017,142,79,1,1.0,0.6850076306476879,40.4
+78186,Turkmenistan,Europe,Ethionamide,Direct from Mfg,2017,433,0,0,1.0,0.6203227626024702,15.7
+79007,Pakistan,Eastern Mediterranean,Bedaquiline,Global Drug Facility (GDF),2017,201,40,1,1.0,0.6320781713815321,20.9
+80458,Moldova,Europe,TB molecular diagnostics,Direct from Mfg,2018,61,-5,0,1.0,0.6598677994307475,27.4
+74380,Kazakhstan,Europe,Clofazimine,Direct from Mfg,2017,200,0,0,1.0,0.5305435163512149,10.4
+75793,Tajikistan,Europe,Levofloxacin,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6502978664782414,20.2
+76075,Bolivia (Plurinational State),Americas,Kanamycin,IDA Foundation,2017,118,-13,0,1.0,0.6707194056602198,31.9
+77123,Bhutan,South-East Asia,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,75,5,1,1.0,0.6605700435944989,32.5
+77236,Pakistan,Eastern Mediterranean,Streptomycin,Global Drug Facility (GDF),2017,225,66,1,1.0,0.6448285417197502,21.2
+77881,Not Defined,Multi-country grant,Moxifloxacin,Direct from Mfg,2017,64,0,0,1.0,0.6470654200644715,47.9
+79302,Pakistan,Eastern Mediterranean,Pyrazinamide,Global Drug Facility (GDF),2017,208,60,1,1.0,0.6458855641941328,22.2
+79495,Armenia,Europe,Protionamide,IDA Foundation,2017,338,6,1,1.0,0.5635179479555174,21.2
+76426,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.1
+79859,Western Asia,Multi-country grant,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,106,35,1,1.0,0.6605958295887718,31.6
+80536,Malawi,Africa,Bedaquiline,Global Drug Facility (GDF),2018,177,-119,0,1.0,0.6354561480929963,20.1
+70385,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6481222627630623,32.7
+71806,Djibouti,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,56,12,1,1.0,0.6264809083835151,27.3
+73905,Bangladesh,South-East Asia,Capreomycin,Direct from Mfg,2017,204,97,1,1.0,0.6442624204061113,14.1
+74473,Bangladesh,South-East Asia,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,215,-26,0,1.0,0.6488228425531412,15.6
+77533,Mali,Africa,TB molecular diagnostics,Direct from Mfg,2018,16,8,1,1.0,0.6453059073107166,27.0
+78137,Angola,Africa,TB molecular diagnostics,Direct from Mfg,2017,425,0,0,1.0,0.627308180705905,17.7
+80105,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,41,0,0,1.0,0.6270890385162313,31.5
+69685,Gambia,Africa,Levofloxacin,IDA Foundation,2017,6,0,0,0.0,0.43701300625916684,32.2
+70015,Bhutan,South-East Asia,Pyrazinamide,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.6562308723629287,32.2
+70244,Not Defined,Multi-country grant,Kanamycin,Direct from Mfg,2017,23,0,0,1.0,0.6424044497887543,44.0
+74745,Mozambique,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,81,0,0,1.0,0.6751695801701711,48.3
+74805,Mozambique,Africa,Pyrazinamide,IDA Foundation,2017,57,0,0,1.0,0.6704963534710048,32.7
+77499,Sao Tome and Principe,Africa,Cycloserine,Global Drug Facility (GDF),2018,152,-49,0,1.0,0.6578628961054783,22.8
+79643,Indonesia,South-East Asia,Bedaquiline,IDA Foundation,2018,191,0,0,1.0,0.584705489967907,20.5
+80263,Indonesia,South-East Asia,Kanamycin,IDA Foundation,2018,243,0,0,1.0,0.5957181580806297,21.5
+71825,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.64642194529352,25.7
+74538,Madagascar,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,341,-60,0,1.0,0.5359185419140171,-9.3
+75860,Kazakhstan,Europe,Protionamide,Direct from Mfg,2018,56,0,0,1.0,0.5654956628938416,40.3
+76615,Chad,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,113,107,1,1.0,0.6637146215898194,44.2
+77591,Kenya,Africa,Ethambutol,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6580581217452478,40.4
+77701,Madagascar,Africa,Protionamide,Global Drug Facility (GDF),2018,174,-21,0,1.0,0.5078866188404491,-5.5
+78372,Indonesia,South-East Asia,TB testing consumables/test kits,"PPM, through IDA",2017,110,-12,0,1.0,0.5461311810405683,31.6
+80320,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,66,-3,0,1.0,0.677365875380553,47.1
+80482,Western Asia,Multi-country grant,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,142,66,1,1.0,0.6679000735402395,42.4
+80588,Uganda,Africa,Ethambutol,Global Drug Facility (GDF),2017,93,123,1,1.0,0.6680027435580455,59.5
+69566,Azerbaijan,Europe,Amikacin,Direct from Mfg,2017,148,17,1,1.0,0.6712213396902746,33.3
+73089,Côte d'Ivoire,Africa,Levofloxacin,IDA Foundation,2017,194,1,1,1.0,0.6540296488566767,20.5
+73653,Nigeria,Africa,Bedaquiline,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6564574605724249,30.9
+73792,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,0,21,1,1.0,0.6529034321605827,44.8
+74505,Mozambique,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,61,0,0,1.0,0.6751695801701711,50.3
+75763,Haiti,Americas,Levofloxacin,Global Drug Facility (GDF),2017,77,0,0,1.0,0.6655891357661349,49.2
+76470,Ethiopia,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,170,-32,0,1.0,0.6550501611919309,33.1
+76878,Armenia,Europe,Isoniazid,IDA Foundation,2017,157,24,1,1.0,0.5135766398305724,23.8
+76883,Armenia,Europe,Delamanid,IDA Foundation,2017,157,24,1,1.0,0.5288364872863766,23.9
+80379,Philippines,Western Pacific,Kanamycin,Direct from Mfg,2018,40,0,0,1.0,0.6634828644573305,47.5
+70112,Nigeria,Africa,Cycloserine,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6594836046879644,31.8
+70234,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,28,0,0,1.0,0.640788388767188,46.5
+73497,Indonesia,South-East Asia,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,315,0,0,1.0,0.57508090976082,20.7
+74807,Mozambique,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,53,0,0,1.0,0.6718731190714202,50.4
+75217,Nigeria,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,110,0,0,1.0,0.6707608941706128,49.6
+78178,Turkmenistan,Europe,Cycloserine,Direct from Mfg,2017,433,-156,0,1.0,0.62162131449419,15.7
+78357,Togo,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,125,5,1,1.0,0.6172516429087936,31.5
+69683,Gambia,Africa,Cycloserine,IDA Foundation,2017,6,0,0,0.0,0.43759440160800406,31.5
+71783,Guinea-Bissau,Africa,Ethionamide,IDA Foundation,2017,96,2,1,1.0,0.6629808203870261,31.6
+74384,Mozambique,Africa,Isoniazid,IDA Foundation,2017,51,1,1,1.0,0.6751695801701711,50.3
+75786,Tajikistan,Europe,Ethambutol,Global Drug Facility (GDF),2017,238,50,1,1.0,0.643547033980166,19.8
+76427,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6638686844088842,101.1
+77503,Kazakhstan,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,63,0,0,1.0,0.5955815788993343,28.4
+77522,Kazakhstan,Europe,Clofazimine,IDA Foundation,2018,34,6,1,1.0,0.5733240262765019,26.9
+79280,Afghanistan,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2018,262,-69,0,1.0,0.6277699782126919,20.1
+68923,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6539879634681202,33.2
+69014,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,105,-11,0,1.0,0.6527315358455248,27.2
+74754,Mozambique,Africa,Delamanid,IDA Foundation,2017,53,0,0,1.0,0.6634172451807285,31.6
+68916,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6539879634681202,33.7
+73406,Georgia,Europe,Moxifloxacin,IDA Foundation,2017,195,-13,0,1.0,0.6332954917111021,20.8
+77759,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,95,54,1,1.0,0.6674585127683756,56.8
+78197,Niger,Africa,Streptomycin,Other n/s,2018,34,59,1,1.0,0.6640379510323734,32.4
+78559,Zanzibar,Africa,TB molecular diagnostics,"PPM, through IDA",2017,229,10,1,1.0,0.6295978950952159,19.0
+79652,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2018,219,0,0,1.0,0.5603222323334396,20.7
+79755,Moldova,Europe,Pyrazinamide,IDA Foundation,2018,180,-39,0,1.0,0.6446353073357667,20.8
+80374,Philippines,Western Pacific,Moxifloxacin,Direct from Mfg,2018,38,0,0,1.0,0.6661313923227353,47.5
+72444,Gambia,Africa,Ethambutol,IDA Foundation,2017,54,0,0,0.0,0.45569801650501474,32.5
+74385,Mozambique,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,49,17,1,1.0,0.666025559363924,50.0
+75415,Nigeria,Africa,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,66,0,0,1.0,0.6783760026709196,62.6
+75863,Kazakhstan,Europe,Delamanid,Direct from Mfg,2018,56,0,0,1.0,0.5361848200568691,26.7
+76465,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,178,20,1,1.0,0.6563856255320142,33.0
+79314,Pakistan,Eastern Mediterranean,Linezolid,Global Drug Facility (GDF),2017,216,90,1,1.0,0.6356618750530835,22.2
+79530,Chad,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,183,80,1,1.0,0.6436274248438354,21.5
+71119,Tajikistan,Europe,Levofloxacin,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6809491735106511,51.7
+79311,Pakistan,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,216,90,1,1.0,0.6326891859333419,20.9
+79354,Uganda,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,120,9,1,1.0,0.6158479401017675,56.1
+80488,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2018,288,0,0,1.0,0.5643603817783472,20.5
+69568,Azerbaijan,Europe,Capreomycin,Direct from Mfg,2017,148,17,1,1.0,0.6752456339323735,43.3
+75723,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,314,0,0,1.0,0.5791020467205963,20.4
+76457,Ethiopia,Africa,Levofloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6640754070686404,94.3
+78084,Angola,Africa,Ethionamide,IDA Foundation,2017,106,11,1,1.0,0.666025559363924,50.0
+68899,Sudan,Eastern Mediterranean,PAS Sodium,Direct from Mfg,2017,36,28,1,1.0,0.6637771678864933,35.2
+71886,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,286,-16,0,1.0,0.6269368625930027,20.0
+73505,Nigeria,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,78,102,1,1.0,0.6653825949663019,43.6
+73853,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.38341055517057737,31.5
+74728,Mozambique,Africa,Ethionamide,IDA Foundation,2017,86,0,0,1.0,0.6751695801701711,47.8
+70092,Nigeria,Africa,Kanamycin,Global Drug Facility (GDF),2017,25,-10,0,1.0,0.65315809766935,44.9
+70194,Panama,Americas,TB molecular diagnostics,Direct from Mfg,2017,112,-31,0,1.0,0.6542414658663831,27.6
+72173,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,73,3,1,1.0,0.6338786769266163,31.8
+72655,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,88,47,1,1.0,0.6965340411683503,41.0
+80404,Western Asia,Multi-country grant,Ethionamide,IDA Foundation,2017,192,3,1,1.0,0.6326910086634161,20.5
+73787,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,0,40,1,1.0,0.6529034321605827,45.1
+74169,Myanmar,South-East Asia,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,229,-67,0,1.0,0.5564315133174348,22.6
+74520,Bangladesh,South-East Asia,Isoniazid,IDA Foundation,2017,142,79,1,1.0,0.6907766640089185,31.0
+76862,Burundi,Africa,TB testing consumables/test kits,Direct from Mfg,2018,50,-1,0,1.0,0.6428728649814324,35.0
+78519,Kazakhstan,Europe,Moxifloxacin,IDA Foundation,2018,13,1,1,1.0,0.5619354076524441,26.5
+79147,Moldova,Europe,TB testing consumables/test kits,Direct from Mfg,2018,48,-4,0,1.0,0.620563032032599,31.6
+79921,Philippines,Western Pacific,Protionamide,Direct from Mfg,2018,66,0,0,1.0,0.6730236020844639,47.8
+80415,Western Asia,Multi-country grant,Pyrazinamide,IDA Foundation,2017,192,96,1,1.0,0.636128983518751,20.5
+70384,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6505072535613164,33.5
+73789,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2017,0,44,1,1.0,0.6529034321605827,46.5
+74234,Eritrea,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,80,137,1,1.0,0.6698578422368568,33.1
+76078,Bolivia (Plurinational State),Americas,Levofloxacin,IDA Foundation,2017,118,-13,0,1.0,0.6708262893015534,31.3
+76478,Paraguay,Americas,TB molecular diagnostics,Direct from Mfg,2018,42,6,1,1.0,0.657401073191318,29.6
+80312,Côte d'Ivoire,Africa,Bedaquiline,IDA Foundation,2018,116,66,1,1.0,0.665177764268133,31.6
+70579,Benin,Africa,Bedaquiline,Global Drug Facility (GDF),2017,21,23,1,1.0,0.6487561871771165,31.5
+71778,Guinea-Bissau,Africa,Ethionamide,IDA Foundation,2017,85,14,1,1.0,0.6616822684953063,31.8
+72637,Kyrgyzstan,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,130,52,1,1.0,0.7091766010663986,39.0
+72652,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,88,47,1,1.0,0.7114525701924878,32.5
+73168,Niger,Africa,Isoniazid,IMRES,2017,59,10,1,1.0,0.6599459253985326,33.4
+76636,Gambia,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,29,0,0,0.0,0.45428931443970333,32.1
+79321,Pakistan,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2017,126,90,1,1.0,0.6631242721723843,42.2
+69256,Côte d'Ivoire,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,91,47,1,1.0,0.6776428974101195,46.2
+73890,Bangladesh,South-East Asia,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,212,1,1,1.0,0.6451191388494375,16.5
+74267,Morocco,Eastern Mediterranean,Ethambutol,IDA Foundation,2017,141,8,1,1.0,0.706846288143776,31.3
+74375,Kazakhstan,Europe,Cycloserine,Direct from Mfg,2017,200,0,0,1.0,0.5187834506712863,10.8
+76724,Morocco,Eastern Mediterranean,Cycloserine,IDA Foundation,2018,21,85,1,1.0,0.7169186385567066,32.4
+78411,Bangladesh,South-East Asia,Ethambutol,IDA Foundation,2017,178,-2,0,1.0,0.664221765683728,20.9
+79077,Uzbekistan,Europe,Ethambutol+Isoniazid+Rifampicin - FDC,IDA Foundation,2017,130,-28,0,1.0,0.6718731190714202,43.6
+79079,Uzbekistan,Europe,TB Cat. I+III Patient Kit A,IDA Foundation,2017,130,-28,0,1.0,0.6745250998063094,49.2
+80553,Malawi,Africa,Delamanid,Global Drug Facility (GDF),2018,164,-122,0,1.0,0.6354561480929963,20.1
+68870,Moldova,Europe,TB testing consumables/test kits,Direct from Mfg,2017,67,-15,0,1.0,0.6390251169783003,31.8
+72443,Gambia,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,54,0,0,0.0,0.45569801650501474,32.4
+76679,Kyrgyzstan,Europe,Protionamide,IDA Foundation,2018,152,-37,0,1.0,0.7232752128506006,27.6
+77696,Madagascar,Africa,Ethambutol,Global Drug Facility (GDF),2018,174,-21,0,0.0,0.49928214002124516,-5.6
+79861,Western Asia,Multi-country grant,Isoniazid,IDA Foundation,2018,106,35,1,1.0,0.6616822684953063,32.3
+70106,Nigeria,Africa,Protionamide,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6661464030540175,48.6
+70237,Not Defined,Multi-country grant,Isoniazid,Direct from Mfg,2017,22,0,0,1.0,0.6395896758938909,33.6
+72175,Mali,Africa,TB testing equipment (non-molecular),Global Drug Facility (GDF),2017,74,2,1,1.0,0.6408414376719319,31.1
+73498,Indonesia,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,315,0,0,1.0,0.573882196887523,20.6
+73499,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2017,315,0,0,1.0,0.5617294603234755,20.7
+74347,Azerbaijan,Europe,Protionamide,Direct from Mfg,2017,292,3,1,1.0,0.6295849929134085,15.4
+77409,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,63,140,1,1.0,0.6113286766443974,31.8
+79278,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,196,0,0,1.0,0.6026633929868274,19.7
+79341,Pakistan,Eastern Mediterranean,Delamanid,Global Drug Facility (GDF),2018,148,21,1,1.0,0.6580781691549111,30.9
+79549,Philippines,Western Pacific,Imipenem+Cilastatin inj,Direct from Mfg,2018,64,0,0,1.0,0.6631196960242696,41.7
+70849,Papua New Guinea,Western Pacific,Levofloxacin,Global Drug Facility (GDF),2017,24,6,1,1.0,0.6517823312926561,31.9
+72466,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6207137358756399,19.0
+73892,Bangladesh,South-East Asia,Ethambutol,Direct from Mfg,2017,212,1,1,1.0,0.6255827969348793,15.9
+76148,India,South-East Asia,Kanamycin,Direct from Mfg,2017,203,45,1,1.0,0.6212820597730734,11.9
+76861,Korea (Democratic Peoples Republic),South-East Asia,Pyrazinamide,IDA Foundation,2017,111,147,1,1.0,0.6646487937635086,36.1
+78023,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2018,33,0,0,1.0,0.6470641792197799,47.0
+79071,Uzbekistan,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,293,9,1,1.0,0.6178759923003323,22.4
+79110,Uzbekistan,Europe,Ethambutol,IDA Foundation,2017,107,69,1,1.0,0.666443389296268,32.5
+79493,Armenia,Europe,Delamanid,IDA Foundation,2017,338,6,1,1.0,0.5640353624318699,20.7
+79876,Western Asia,Multi-country grant,Isoniazid,IDA Foundation,2018,0,59,1,1.0,0.6512738476109773,32.2
+80120,Moldova,Europe,Amikacin,IDA Foundation,2018,180,1,1,1.0,0.6388123416821775,20.8
+80262,Indonesia,South-East Asia,Capreomycin,IDA Foundation,2018,243,0,0,1.0,0.589489442910351,21.5
+68919,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6539879634681202,33.2
+72445,Gambia,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,54,0,0,0.0,0.4598796935067872,32.4
+73187,Niger,Africa,Streptomycin,IMRES,2017,178,-98,0,1.0,0.6491689578931222,19.9
+73399,Moldova,Europe,Levofloxacin,IDA Foundation,2017,177,26,1,1.0,0.6578705114473594,21.7
+73590,Nigeria,Africa,Clofazimine,IDA Foundation,2017,115,43,1,1.0,0.6591903940557186,31.6
+74731,Mozambique,Africa,Levofloxacin,IDA Foundation,2017,86,0,0,1.0,0.6751695801701711,52.2
+76855,Korea (Democratic Peoples Republic),South-East Asia,Ethionamide,IDA Foundation,2017,155,105,1,1.0,0.666025559363924,27.8
+76886,Armenia,Europe,Capreomycin,IDA Foundation,2017,157,24,1,1.0,0.5389937683262732,26.8
+77595,Kenya,Africa,Moxifloxacin,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6622891386471028,41.0
+78161,Turkmenistan,Europe,TB molecular diagnostics,Direct from Mfg,2017,169,-13,0,1.0,0.6522628136957277,17.9
+79073,Uzbekistan,Europe,Moxifloxacin,IDA Foundation,2017,293,9,1,1.0,0.6349747805791176,22.0
+72016,Central African Republic,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,151,9,1,1.0,0.661398677258046,42.1
+75787,Tajikistan,Europe,Isoniazid,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6373723342462613,19.8
+76675,Kyrgyzstan,Europe,Delamanid,IDA Foundation,2018,152,-37,0,1.0,0.6879734912543206,24.4
+79156,Azerbaijan,Europe,Amikacin,Direct from Mfg,2018,104,10,1,1.0,0.6594836046879644,33.1
+79339,Pakistan,Eastern Mediterranean,Cycloserine,Global Drug Facility (GDF),2018,93,47,1,1.0,0.6649133344631166,51.4
+79531,Chad,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,183,80,1,1.0,0.6448261377171326,21.9
+70583,Benin,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,21,23,1,1.0,0.6518295960866525,32.2
+72469,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6245477850112852,19.0
+73734,Kosovo,Europe,Bedaquiline,IDA Foundation,2017,268,19,1,0.0,0.3884271865300823,-45.5
+74053,Morocco,Eastern Mediterranean,Kanamycin,IDA Foundation,2017,24,1,1,1.0,0.7090108524647822,32.4
+74349,Azerbaijan,Europe,Amikacin,Direct from Mfg,2017,294,4,1,1.0,0.6290995445219305,15.9
+75521,Indonesia,South-East Asia,Clofazimine,IDA Foundation,2017,385,0,0,1.0,0.5655590946516446,20.3
+75769,Haiti,Americas,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,277,33,1,1.0,0.6245384775048782,19.9
+77520,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Rifampicin - FDC,IDA Foundation,2017,295,45,1,1.0,0.6581462642226137,20.3
+77576,Kenya,Africa,Isoniazid,Direct from Mfg,2017,83,74,1,1.0,0.6730236020844639,59.7
+77994,Turkmenistan,Europe,Cycloserine,IDA Foundation,2017,94,65,1,1.0,0.6699040840764632,33.0
+74222,Eritrea,Africa,TB molecular diagnostics,IDA Foundation,2017,81,74,1,1.0,0.6575924650320972,29.9
+74821,Mozambique,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,73,0,0,1.0,0.6751695801701711,50.3
+75641,Uzbekistan,Europe,Capreomycin,IDA Foundation,2017,145,69,1,1.0,0.6646201238308707,43.0
+70010,Bhutan,South-East Asia,Amikacin,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.6545628989864462,31.9
+71814,Romania,Europe,Cycloserine,IDA Foundation,2017,173,9,1,1.0,0.6554198485769182,25.3
+73685,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6263211768684149,19.8
+73873,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,180,-106,0,1.0,0.6334117117867862,21.4
+77880,Not Defined,Multi-country grant,Capreomycin,Direct from Mfg,2017,64,0,0,1.0,0.6377896141610477,45.9
+79307,Pakistan,Eastern Mediterranean,Ethionamide,Global Drug Facility (GDF),2017,215,67,1,1.0,0.6424475893387979,22.2
+79883,Western Asia,Multi-country grant,Pyrazinamide,IDA Foundation,2017,92,-2,0,1.0,0.6606430943827682,32.5
+80568,Malawi,Africa,Clofazimine,Global Drug Facility (GDF),2018,168,-135,0,1.0,0.6518271538201216,20.4
+68921,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6539879634681202,33.2
+70099,Nigeria,Africa,Isoniazid,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6517823312926561,32.2
+70238,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2017,22,0,0,1.0,0.6393829532341347,44.3
+73684,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6394083707614996,20.9
+73808,Not Defined,Multi-country grant,Ethambutol,Direct from Mfg,2017,0,57,1,1.0,0.6517047192872855,41.9
+73893,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,190,77,1,1.0,0.6376267289525006,16.5
+74151,Myanmar,South-East Asia,Pyrazinamide,Global Drug Facility (GDF),2017,202,-103,0,1.0,0.567114476347773,17.0
+74152,Myanmar,South-East Asia,Amikacin,Global Drug Facility (GDF),2017,202,-102,0,1.0,0.569738251505448,17.0
+74343,Azerbaijan,Europe,Cycloserine,Direct from Mfg,2017,292,3,1,1.0,0.6326832481934819,15.4
+74640,South Sudan,Africa,Isoniazid,Direct from Mfg,2017,87,3,1,1.0,0.6659731637268256,32.3
+69567,Azerbaijan,Europe,Moxifloxacin,Direct from Mfg,2017,148,17,1,1.0,0.6712213396902746,31.8
+73686,Nigeria,Africa,Protionamide,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6441977183723057,19.6
+74366,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,16.6
+75201,Nigeria,Africa,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,66,3,1,1.0,0.6783760026709196,62.6
+76159,India,South-East Asia,Moxifloxacin,Direct from Mfg,2017,99,79,1,1.0,0.66274724099401,40.0
+76460,Ethiopia,Africa,Levofloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6640754070686404,72.0
+77163,Moldova,Europe,Pyrazinamide,IDA Foundation,2018,112,42,1,1.0,0.6681439421234482,31.7
+77502,Kazakhstan,Europe,Ethambutol,IDA Foundation,2018,31,-7,0,1.0,0.5669836645750411,27.4
+78522,Kazakhstan,Europe,Clofazimine,IDA Foundation,2018,13,1,1,1.0,0.5727812662828138,26.1
+80125,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,319,33,1,1.0,0.6353829252534458,19.5
+70007,Bhutan,South-East Asia,Levofloxacin,Global Drug Facility (GDF),2017,32,28,1,1.0,0.660443112543502,32.5
+70110,Nigeria,Africa,Kanamycin,Global Drug Facility (GDF),2017,78,15,1,1.0,0.6608593710646584,47.4
+72728,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,281,58,1,1.0,0.6490608546421022,21.5
+73662,Nigeria,Africa,Delamanid,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6564574605724249,30.9
+75342,Nigeria,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,93,-2,0,1.0,0.6707608941706128,51.0
+79756,Moldova,Europe,Levofloxacin,IDA Foundation,2018,180,-39,0,1.0,0.642396045353729,22.0
+69668,Gambia,Africa,Ethionamide,IDA Foundation,2017,10,0,0,0.0,0.43759440160800406,31.5
+71495,Sao Tome and Principe,Africa,Streptomycin,Direct from Mfg,2017,72,96,1,1.0,0.6564574605724249,31.8
+73812,Tajikistan,Europe,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,77,1,1,1.0,0.6807483746533549,48.2
+74346,Azerbaijan,Europe,Moxifloxacin,Direct from Mfg,2017,292,3,1,1.0,0.6290995445219305,15.9
+75818,Haiti,Americas,Cycloserine,Global Drug Facility (GDF),2017,149,0,0,1.0,0.6655891357661349,40.2
+77996,Turkmenistan,Europe,Delamanid,IDA Foundation,2017,94,65,1,1.0,0.6668779399609237,33.0
+78513,Kazakhstan,Europe,Capreomycin,IDA Foundation,2018,13,1,1,1.0,0.5783573487818209,37.8
+80076,Belarus,Europe,TB molecular diagnostics,IDA Foundation,2018,41,0,0,1.0,0.6471524940200333,30.5
+80414,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2017,192,96,1,1.0,0.6326910086634161,20.5
+68902,Sudan,Eastern Mediterranean,Clofazimine,Direct from Mfg,2017,36,28,1,1.0,0.6606796604994926,35.2
+70246,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,16,0,0,1.0,0.6509144622186772,43.0
+71014,Senegal,Africa,Clofazimine,IDA Foundation,2017,95,17,1,1.0,0.6575696854732324,48.3
+72012,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2017,235,4,1,1.0,0.5673340209266876,20.3
+74237,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,65,0,0,1.0,0.6505856671710387,29.1
+74408,Kazakhstan,Europe,Kanamycin,IDA Foundation,2018,24,0,0,1.0,0.5789319184986925,26.8
+76552,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2018,113,-56,0,1.0,0.6727676779265577,92.3
+78358,Togo,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,125,5,1,1.0,0.6172516429087936,31.5
+79305,Pakistan,Eastern Mediterranean,Pyrazinamide,Global Drug Facility (GDF),2017,216,66,1,1.0,0.6458855641941328,22.2
+79499,Armenia,Europe,Kanamycin,IDA Foundation,2017,338,6,1,1.0,0.5664203532301241,20.7
+70133,Zimbabwe,Africa,Linezolid,Global Drug Facility (GDF),2017,16,0,0,1.0,0.672353417065895,31.5
+74189,Tanzania (United Republic),Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,81,15,1,1.0,0.6352146909253125,50.2
+77515,Ukraine,Europe,Capreomycin,IDA Foundation,2017,35,0,0,1.0,0.659400909517501,46.9
+78103,Angola,Africa,Isoniazid,IDA Foundation,2017,187,44,1,1.0,0.6334229919366633,21.6
+78168,Turkmenistan,Europe,Levofloxacin,IDA Foundation,2017,362,-14,0,1.0,0.6497556835445328,20.7
+79865,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2018,0,59,1,1.0,0.6528945561934634,31.5
+69670,Gambia,Africa,Pyrazinamide,IDA Foundation,2017,10,0,0,0.0,0.43926237498448656,32.2
+70269,Madagascar,Africa,Clofazimine,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5172322171220765,13.3
+73081,Côte d'Ivoire,Africa,Isoniazid,IDA Foundation,2017,218,5,1,1.0,0.6488099032435257,20.8
+74698,Djibouti,Eastern Mediterranean,Cycloserine,Global Drug Facility (GDF),2017,24,27,1,1.0,0.6375993909979499,31.5
+79296,Pakistan,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2017,169,78,1,1.0,0.6538491903954852,21.6
+73172,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,90,1,1,1.0,0.6687433836844588,32.7
+73957,Guatemala,Americas,Kanamycin,Global Drug Facility (GDF),2017,38,-38,0,1.0,0.663317904768933,32.7
+74022,Zimbabwe,Africa,Ethionamide,Global Drug Facility (GDF),2017,42,0,0,1.0,0.680337762460351,48.5
+74212,Tanzania (United Republic),Africa,Isoniazid,Global Drug Facility (GDF),2017,79,104,1,1.0,0.6306001998087172,50.2
+74354,Azerbaijan,Europe,Bedaquiline,Direct from Mfg,2017,294,4,1,1.0,0.6290995445219305,18.4
+76717,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2017,248,-14,0,1.0,0.5873241172621102,17.3
+77291,Papua New Guinea,Western Pacific,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2018,29,22,1,1.0,0.6617385559790129,50.3
+77473,Mozambique,Africa,Pyrazinamide,IDA Foundation,2017,262,0,0,1.0,0.6429134542695898,20.6
+77903,Benin,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,0,0,0,1.0,0.6528687701991905,31.5
+78503,Sudan,Eastern Mediterranean,Clofazimine,Direct from Mfg,2018,103,40,1,1.0,0.6639796576185246,35.3
+79074,Uzbekistan,Europe,Pyrazinamide,IDA Foundation,2017,293,9,1,1.0,0.6384127554344526,22.0
+79857,Western Asia,Multi-country grant,Rifampicin,IDA Foundation,2018,100,100,1,1.0,0.6605958295887718,31.6
+79935,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2018,113,-8,0,1.0,0.6697398503950189,31.3
+74227,Eritrea,Africa,Levofloxacin,IDA Foundation,2017,117,50,1,1.0,0.6663103376271923,31.4
+76856,Korea (Democratic Peoples Republic),South-East Asia,Levofloxacin,IDA Foundation,2017,155,105,1,1.0,0.666025559363924,27.7
+69713,Gambia,Africa,Cycloserine,IDA Foundation,2017,30,0,0,0.0,0.43759440160800406,31.5
+71756,Mongolia,Western Pacific,Meropenem,Global Drug Facility (GDF),2017,196,1,1,1.0,0.6245609316800381,19.7
+73730,Kosovo,Europe,Linezolid,IDA Foundation,2017,268,19,1,0.0,0.3878952716364653,-42.6
+74247,Georgia,Europe,TB molecular diagnostics,Direct from Mfg,2017,35,-6,0,1.0,0.6444532910103549,27.2
+74368,Azerbaijan,Europe,Bedaquiline,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,22.0
+75839,Kazakhstan,Europe,Amikacin,Direct from Mfg,2018,56,0,0,1.0,0.5550099497606941,28.9
+77562,Côte d'Ivoire,Africa,Kanamycin,Direct from Mfg,2017,309,3,1,1.0,0.6506249888939782,16.7
+78913,Americas,Multi-country grant,TB molecular diagnostics,Global Drug Facility (GDF),2018,43,0,0,1.0,0.6440764715550413,28.2
+79109,Uzbekistan,Europe,Delamanid,IDA Foundation,2017,107,69,1,1.0,0.6634172451807285,32.1
+70011,Bhutan,South-East Asia,Clofazimine,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.6531574634533928,31.5
+73687,Nigeria,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6431106011610946,19.8
+75640,Uzbekistan,Europe,Clofazimine,IDA Foundation,2017,145,69,1,1.0,0.6591903940557186,31.6
+76082,Bolivia (Plurinational State),Americas,Ethionamide,IDA Foundation,2017,218,-2,0,1.0,0.648280449593188,21.2
+76622,Chad,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,199,-46,0,1.0,0.6384226372224653,23.5
+77526,Mozambique,Africa,Clofazimine,IDA Foundation,2017,122,162,1,1.0,0.6650379537632146,31.5
+79529,Chad,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,183,80,1,1.0,0.6422919605037519,21.9
+76738,Burkina Faso,Africa,Levofloxacin,Global Drug Facility (GDF),2017,34,46,1,1.0,0.6561836075689323,31.9
+79515,Armenia,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,4,47,1,1.0,0.5144730806609414,32.2
+79899,Western Asia,Multi-country grant,Ethambutol+Isoniazid+Rifampicin - FDC,IDA Foundation,2017,97,78,1,1.0,0.666443389296268,31.5
+67659,Morocco,Eastern Mediterranean,Levofloxacin,IDA Foundation,2017,6,15,1,1.0,0.7104162879978355,32.7
+74369,Azerbaijan,Europe,Imipenem+Cilastatin inj,Direct from Mfg,2017,196,2,1,1.0,0.6095934594678394,17.3
+74409,Kazakhstan,Europe,Protionamide,IDA Foundation,2018,24,0,0,1.0,0.5715778274507604,35.8
+75086,Somalia,Eastern Mediterranean,Ethionamide,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6245204884972461,31.3
+75784,Tajikistan,Europe,Clofazimine,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6481055056920586,20.0
+77518,Bangladesh,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,336,-4,0,1.0,0.6545940192415047,20.7
+78401,Bangladesh,South-East Asia,Ethambutol,IDA Foundation,2017,154,18,1,1.0,0.6707507037555016,24.5
+79315,Pakistan,Eastern Mediterranean,Moxifloxacin,Global Drug Facility (GDF),2017,216,90,1,1.0,0.6294439263351348,21.2
+69863,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+70584,Gambia,Africa,Isoniazid,IDA Foundation,2017,121,0,0,0.0,0.43921699847943046,31.5
+71614,South Sudan,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,111,29,1,1.0,0.6649133344631166,47.3
+73725,Kosovo,Europe,Isoniazid,IDA Foundation,2017,268,19,1,0.0,0.39265879946511145,-39.5
+73956,Guatemala,Americas,Ethionamide,Global Drug Facility (GDF),2017,38,-38,0,1.0,0.6673718681673914,43.6
+79081,Uzbekistan,Europe,Ethambutol,IDA Foundation,2017,114,-34,0,1.0,0.6675298282028025,33.1
+79340,Pakistan,Eastern Mediterranean,Bedaquiline,Global Drug Facility (GDF),2018,128,3,1,1.0,0.6580781691549111,31.5
+79506,Armenia,Europe,Clofazimine,IDA Foundation,2017,338,6,1,1.0,0.5683491335854175,20.7
+80006,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2018,152,2,1,1.0,0.6277975662979048,21.1
+80061,Nepal,South-East Asia,TB testing consumables/test kits,"PPM, through IDA",2017,274,-1,0,0.0,0.4939931787062592,19.8
+69444,Armenia,Europe,Isoniazid,IDA Foundation,2017,65,0,0,1.0,0.5086020187329856,32.7
+70847,Papua New Guinea,Western Pacific,Cycloserine,Global Drug Facility (GDF),2017,24,6,1,1.0,0.6528687701991905,31.5
+71112,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,630,-477,0,1.0,0.5382400642501171,14.4
+72630,Kyrgyzstan,Europe,Ethambutol,IDA Foundation,2017,139,60,1,1.0,0.7133177928158331,31.3
+74199,Tanzania (United Republic),Africa,Clofazimine,Global Drug Facility (GDF),2017,78,2,1,1.0,0.6441388172804622,31.6
+76459,Ethiopia,Africa,Levofloxacin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6652741199419375,100.3
+77757,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,95,60,1,1.0,0.6674585127683756,56.8
+77883,Not Defined,Multi-country grant,Protionamide,Direct from Mfg,2017,43,0,0,1.0,0.6415786458357963,48.9
+70192,Panama,Americas,TB molecular diagnostics,Direct from Mfg,2017,112,-31,0,1.0,0.6558621744488692,27.6
+70937,Sudan,Eastern Mediterranean,Ethambutol+Isoniazid - FDC,Direct from Mfg,2017,107,35,1,1.0,0.672047891517631,48.8
+74146,Myanmar,South-East Asia,Pyrazinamide,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.567114476347773,17.0
+74147,Myanmar,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.5636765014924379,17.0
+74223,Eritrea,Africa,Capreomycin,IDA Foundation,2017,117,50,1,1.0,0.6680494800894594,42.5
+75854,Kazakhstan,Europe,PAS Sodium,Direct from Mfg,2018,56,0,0,1.0,0.5671193723771302,36.4
+76606,Chad,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,108,166,1,1.0,0.6601999643847488,44.2
+77523,Kazakhstan,Europe,Ethambutol,IDA Foundation,2018,34,6,1,1.0,0.5850266798195178,27.6
+77963,Angola,Africa,Cycloserine,IDA Foundation,2017,79,51,1,1.0,0.6718731190714202,47.8
+80231,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2018,164,-87,0,1.0,0.5971030010821043,19.2
+70250,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2017,16,0,0,1.0,0.6326368991827463,32.2
+71453,Sao Tome and Principe,Africa,Ethionamide,IDA Foundation,2017,111,-7,0,1.0,0.6605958295887718,31.6
+71813,Romania,Europe,Cycloserine,IDA Foundation,2017,173,9,1,1.0,0.653034857778664,25.7
+74202,Tanzania (United Republic),Africa,Delamanid,Global Drug Facility (GDF),2017,78,2,1,1.0,0.642518108697976,31.6
+77602,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,65,81,1,1.0,0.6674585127683756,56.8
+77646,Malawi,Africa,Isoniazid,Global Drug Facility (GDF),2018,140,-93,0,1.0,0.6543898884434874,42.5
+79858,Western Asia,Multi-country grant,Streptomycin,IDA Foundation,2018,100,100,1,1.0,0.6575696854732324,31.6
+80318,Côte d'Ivoire,Africa,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,75,22,1,1.0,0.6795331030665523,47.5
+67849,Tajikistan,Europe,Capreomycin,Global Drug Facility (GDF),2017,31,10,1,1.0,0.6778562790337403,47.5
+70869,Bangladesh,South-East Asia,Capreomycin,Direct from Mfg,2017,78,-1,0,1.0,0.675584710091729,46.8
+73911,Bangladesh,South-East Asia,PAS Sodium,Direct from Mfg,2017,204,97,1,1.0,0.6501806941999294,16.0
+77454,Viet Nam,Western Pacific,Kanamycin,Global Drug Facility (GDF),2017,87,88,1,1.0,0.6870311336407149,48.3
+79016,Not Defined,Multi-country grant,Moxifloxacin,Direct from Mfg,2018,21,0,0,1.0,0.6436276262571589,44.6
+79560,Philippines,Western Pacific,Clofazimine,Direct from Mfg,2018,34,0,0,1.0,0.6661313923227353,46.3
+79650,Indonesia,South-East Asia,Linezolid,IDA Foundation,2018,219,0,0,1.0,0.570564234310558,20.7
+79788,Nepal,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,141,13,1,1.0,0.5682145778865,43.3
+80556,Malawi,Africa,Clofazimine,Global Drug Facility (GDF),2018,164,-122,0,1.0,0.6376296290066346,20.1
+80558,Malawi,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,144,-74,0,1.0,0.6531911755701901,41.1
+75409,Nigeria,Africa,TB Cat. I+III Patient Kit A,Global Drug Facility (GDF),2017,223,-4,0,1.0,0.6291358456228835,37.4
+76554,Ethiopia,Africa,Linezolid,Global Drug Facility (GDF),2018,113,-56,0,1.0,0.6715689650532605,87.3
+79070,Uzbekistan,Europe,Capreomycin,IDA Foundation,2017,293,9,1,1.0,0.638558484250669,22.7
+79516,Armenia,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2018,4,47,1,1.0,0.5144730806609414,32.2
+70876,Kyrgyzstan,Europe,Kanamycin,IDA Foundation,2017,79,-1,0,1.0,0.7079440374759733,41.4
+71872,Pakistan,Eastern Mediterranean,TB molecular diagnostics,Global Drug Facility (GDF),2017,24,26,1,1.0,0.6455269207631062,41.7
+73247,Sao Tome and Principe,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,201,66,1,1.0,0.6085302176658246,16.0
+73510,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,78,102,1,1.0,0.6635078989300632,47.3
+79162,Azerbaijan,Europe,Delamanid,Direct from Mfg,2018,104,10,1,1.0,0.6564574605724249,31.6
+79188,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2018,66,1,1,1.0,0.6594836046879644,33.3
+69684,Gambia,Africa,Cycloserine,IDA Foundation,2017,6,0,0,0.0,0.43759440160800406,31.5
+71013,Senegal,Africa,Protionamide,IDA Foundation,2017,95,17,1,1.0,0.6570811723837012,48.3
+71126,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2017,120,-36,0,1.0,0.5903642405560657,26.9
+71685,Romania,Europe,PAS Sodium,IDA Foundation,2017,164,9,1,1.0,0.6547269296326115,25.7
+71818,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.64642194529352,25.7
+71874,Pakistan,Eastern Mediterranean,TB testing equipment (non-molecular),Direct from Mfg,2017,54,2,1,1.0,0.6408414376719319,31.1
+72084,Togo,Africa,TB molecular diagnostics,"PPM, through IDA",2017,96,-13,0,1.0,0.6359674039522308,28.0
+72726,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,106,14,1,1.0,0.7266455090789676,44.2
+74058,Morocco,Eastern Mediterranean,Moxifloxacin,IDA Foundation,2017,24,1,1,1.0,0.7100972913713167,32.4
+76744,Burkina Faso,Africa,PAS Sodium,Global Drug Facility (GDF),2017,34,46,1,1.0,0.6578756794228797,31.5
+79543,Chad,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6398363175792883,20.9
+79769,Bulgaria,Europe,Protionamide,IDA Foundation,2018,40,0,0,0.0,0.39075788980315507,31.3
+79933,Western Asia,Multi-country grant,Levofloxacin,IDA Foundation,2018,113,-8,0,1.0,0.6697398503950189,31.3
+71673,Guinea-Bissau,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,Global Drug Facility (GDF),2017,135,5,1,1.0,0.6594836046879644,31.2
+71764,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,128,0,0,1.0,0.6418699614227851,31.5
+73949,Morocco,Eastern Mediterranean,Pyrazinamide,IDA Foundation,2017,8,40,1,1.0,0.7011565090013411,32.2
+74166,Myanmar,South-East Asia,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,229,-82,0,1.0,0.5777302227538407,16.4
+76108,India,South-East Asia,Capreomycin,Direct from Mfg,2017,126,0,0,1.0,0.6714588318807807,39.2
+77884,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2017,43,0,0,1.0,0.6323028399323726,45.7
+78413,Bangladesh,South-East Asia,Linezolid,IDA Foundation,2017,178,-2,0,1.0,0.6625762050623021,20.9
+79157,Azerbaijan,Europe,Bedaquiline,Direct from Mfg,2018,104,10,1,1.0,0.6580781691549111,30.6
+80380,Philippines,Western Pacific,Protionamide,Direct from Mfg,2018,40,0,0,1.0,0.6675368278557887,48.0
+71812,Romania,Europe,Cycloserine,IDA Foundation,2017,173,9,1,1.0,0.6554198485769182,25.3
+72651,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,88,47,1,1.0,0.7063615484395231,31.8
+77697,Madagascar,Africa,Ethionamide,Global Drug Facility (GDF),2018,174,-21,0,0.0,0.49928214002124516,-5.5
+79498,Armenia,Europe,Amikacin,IDA Foundation,2017,338,6,1,1.0,0.5726765775386022,20.7
+80591,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2018,175,-122,0,1.0,0.6022380525358703,20.2
+69859,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+70131,Zimbabwe,Africa,Ethambutol,Global Drug Facility (GDF),2017,20,0,0,1.0,0.6643681244911265,46.6
+75234,Pakistan,Eastern Mediterranean,TB molecular diagnostics,Global Drug Facility (GDF),2017,11,39,1,1.0,0.6497552189186548,42.7
+75789,Tajikistan,Europe,Moxifloxacin,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6481055056920586,19.8
+76083,Bolivia (Plurinational State),Americas,Ethionamide,IDA Foundation,2017,218,-2,0,1.0,0.6506654403914421,21.2
+76444,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6568182460512458,77.5
+79978,Kazakhstan,Europe,Clofazimine,IDA Foundation,2018,18,0,0,1.0,0.5707833570757826,35.7
+70271,Madagascar,Africa,Ethionamide,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5170169440726438,10.0
+71824,Romania,Europe,Linezolid,IDA Foundation,2017,173,9,1,1.0,0.6561689122473302,25.3
+74054,Morocco,Eastern Mediterranean,Ethambutol,IDA Foundation,2017,24,1,1,1.0,0.7104162879978355,32.4
+74367,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2017,174,2,1,1.0,0.6469841326886812,16.7
+77516,Ukraine,Europe,Levofloxacin,IDA Foundation,2018,21,0,0,1.0,0.6617709831591061,43.3
+68924,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6539879634681202,33.7
+70386,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6481222627630623,32.7
+76940,Kyrgyzstan,Europe,Levofloxacin,IDA Foundation,2018,152,-1,0,1.0,0.7218657832302592,27.7
+70598,Gambia,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,27,0,0,0.0,0.43759440160800406,31.5
+70848,Papua New Guinea,Western Pacific,Kanamycin,Global Drug Facility (GDF),2017,24,6,1,1.0,0.65315809766935,45.3
+71677,Moldova,Europe,Levofloxacin,IDA Foundation,2017,151,65,1,1.0,0.6700311843458023,41.9
+71771,Guinea-Bissau,Africa,Isoniazid,Global Drug Facility (GDF),2017,57,120,1,1.0,0.6594836046879644,32.5
+73398,Moldova,Europe,Ethambutol,IDA Foundation,2017,177,26,1,1.0,0.654286807775808,20.9
+74224,Eritrea,Africa,Cycloserine,IDA Foundation,2017,117,50,1,1.0,0.651158822475677,31.6
+74363,Azerbaijan,Europe,Moxifloxacin,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,17.4
+76109,India,South-East Asia,Cycloserine,Direct from Mfg,2017,264,-36,0,1.0,0.6100397739671111,1.9
+76423,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6568182460512458,77.5
+77901,Benin,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,0,0,0,1.0,0.6572120610678082,46.0
+78021,Not Defined,Multi-country grant,Isoniazid,Direct from Mfg,2018,33,0,0,1.0,0.6372447162588556,32.5
+79979,Kazakhstan,Europe,Ethambutol,IDA Foundation,2018,18,0,0,1.0,0.5993807593228779,27.1
+80372,Philippines,Western Pacific,Isoniazid,Direct from Mfg,2018,66,0,0,1.0,0.6718248892111667,43.2
+68904,Sudan,Eastern Mediterranean,Moxifloxacin,Direct from Mfg,2017,36,28,1,1.0,0.662085096032546,35.2
+70388,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6481222627630623,32.7
+71454,Sao Tome and Principe,Africa,Cycloserine,IDA Foundation,2017,111,-7,0,1.0,0.6605958295887718,31.6
+72638,Kyrgyzstan,Europe,Ethambutol,IDA Foundation,2017,130,52,1,1.0,0.7133177928158331,31.2
+73248,Sao Tome and Principe,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,201,66,1,1.0,0.6174425593507638,16.0
+73856,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.3698787483584589,31.5
+74359,Azerbaijan,Europe,Kanamycin,Direct from Mfg,2017,174,2,1,1.0,0.6434004290171298,17.4
+76625,Chad,Africa,Streptomycin,Global Drug Facility (GDF),2017,199,-46,0,1.0,0.6396582625441262,22.9
+76892,Armenia,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,157,73,1,1.0,0.548512529832235,23.9
+79102,Uzbekistan,Europe,Clofazimine,IDA Foundation,2017,107,69,1,1.0,0.6692689706650696,44.0
+79508,Armenia,Europe,Cycloserine,IDA Foundation,2017,338,6,1,1.0,0.5640353624318699,20.7
+69906,Indonesia,South-East Asia,Linezolid,IDA Foundation,2017,198,0,0,1.0,0.5850877783230108,20.8
+70045,Bhutan,South-East Asia,Kanamycin,Global Drug Facility (GDF),2017,105,6,1,1.0,0.6615351723676768,42.6
+70093,Nigeria,Africa,Levofloxacin,Global Drug Facility (GDF),2017,25,-10,0,1.0,0.6572120610678082,47.6
+70096,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,7,5,1,1.0,0.6558066255347549,46.1
+73205,Kyrgyzstan,Europe,Ethambutol,IDA Foundation,2017,149,29,1,1.0,0.7133177928158331,31.3
+75283,Moldova,Europe,Ethionamide,IDA Foundation,2017,178,74,1,1.0,0.6566717985740623,21.5
+79439,Sudan,Eastern Mediterranean,Pyrazinamide,Direct from Mfg,2018,138,8,1,1.0,0.6642752887502827,33.4
+79539,Chad,Africa,Kanamycin,Global Drug Facility (GDF),2017,222,46,1,1.0,0.6396582625441262,20.9
+70235,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,28,0,0,1.0,0.6285839350080096,32.2
+72601,Djibouti,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2017,279,20,1,1.0,0.6010425981993677,15.8
+78170,Turkmenistan,Europe,Protionamide,IDA Foundation,2017,362,-14,0,1.0,0.6516589843178429,21.2
+78502,Sudan,Eastern Mediterranean,Bedaquiline,Direct from Mfg,2018,103,40,1,1.0,0.6623589490360384,35.3
+78512,Kazakhstan,Europe,Amikacin,IDA Foundation,2018,13,1,1,1.0,0.573896920570695,26.9
+68901,Sudan,Eastern Mediterranean,Pyrazinamide,Direct from Mfg,2017,36,28,1,1.0,0.6609752916312507,35.9
+73780,Not Defined,Multi-country grant,Levofloxacin,Direct from Mfg,2017,0,27,1,1.0,0.6529034321605827,45.2
+74215,Tanzania (United Republic),Africa,Pyrazinamide,Global Drug Facility (GDF),2017,47,86,1,1.0,0.6583920686360576,33.0
+74730,Mozambique,Africa,Isoniazid,IDA Foundation,2017,86,0,0,1.0,0.6697398503950189,32.3
+77952,Angola,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2018,72,71,1,1.0,0.6752853383604184,47.9
+79392,Kyrgyzstan,Europe,Rifampicin,IDA Foundation,2018,152,80,1,1.0,0.7206670703569619,26.9
+72448,Gambia,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,"PPM, through IDA",2017,196,0,0,0.0,0.48628819444900745,19.1
+73114,Armenia,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,155,0,0,0.0,0.47899553508461085,23.2
+73178,Niger,Africa,Streptomycin,IMRES,2017,365,-212,0,1.0,0.6453978137838176,18.6
+73974,Fiji,Western Pacific,TB molecular diagnostics,Direct from Mfg,2017,21,38,1,1.0,0.655630674098697,27.6
+74209,Moldova,Europe,TB testing consumables/test kits,Direct from Mfg,2017,62,57,1,1.0,0.620563032032599,31.6
+74474,Bangladesh,South-East Asia,Isoniazid+Pyrazinamide+Rifampicin - FDC,Direct from Mfg,2017,215,-26,0,1.0,0.6434627458493111,16.0
+75768,Haiti,Americas,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,277,33,1,1.0,0.629952677116725,19.7
+77888,Not Defined,Multi-country grant,Kanamycin,Direct from Mfg,2018,43,0,0,1.0,0.6354809397402442,45.9
+69719,Gambia,Africa,Ethambutol,IDA Foundation,2017,25,0,0,0.0,0.43759440160800406,32.5
+71875,Pakistan,Eastern Mediterranean,TB testing equipment (non-molecular),Direct from Mfg,2017,92,0,0,1.0,0.6408414376719319,31.1
+73513,Nigeria,Africa,Clofazimine,Global Drug Facility (GDF),2017,201,71,1,1.0,0.6429325461259324,19.8
+74355,Azerbaijan,Europe,PAS Sodium,Direct from Mfg,2017,154,6,1,1.0,0.6618685954862187,21.1
+78578,Kazakhstan,Europe,Delamanid,IDA Foundation,2018,10,1,1,1.0,0.5662312457920097,26.2
+69907,Indonesia,South-East Asia,Bedaquiline,IDA Foundation,2017,156,0,0,1.0,0.5974000542457198,23.4
+73822,Niger,Africa,TB molecular diagnostics,Direct from Mfg,2017,28,-2,0,1.0,0.6455597129045458,27.4
+73854,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.38341055517057737,31.5
+74268,Morocco,Eastern Mediterranean,Cycloserine,IDA Foundation,2017,141,8,1,1.0,0.7079011404644512,30.9
+75413,Nigeria,Africa,Ethambutol,Global Drug Facility (GDF),2017,178,0,0,1.0,0.6575843384053114,21.7
+78240,Turkmenistan,Europe,Streptomycin,Direct from Mfg,2018,168,-16,0,1.0,0.6431592351565623,16.1
+78521,Kazakhstan,Europe,Pyrazinamide,IDA Foundation,2018,13,1,1,1.0,0.595011860464778,26.3
+73203,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,149,29,1,1.0,0.6936814102791122,41.7
+73732,Kosovo,Europe,Protionamide,IDA Foundation,2017,268,19,1,0.0,0.37504015546340963,-44.5
+74353,Azerbaijan,Europe,Delamanid,Direct from Mfg,2017,294,4,1,1.0,0.6290995445219305,15.9
+74547,South Sudan,Africa,Ethambutol,Direct from Mfg,2017,87,3,1,1.0,0.6659731637268256,32.3
+76607,Chad,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,108,166,1,1.0,0.6601999643847488,42.9
+79076,Uzbekistan,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,130,-28,0,1.0,0.6718731190714202,43.6
+70254,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2017,26,0,0,1.0,0.6424563621436706,46.0
+74249,Papua New Guinea,Western Pacific,Levofloxacin,Global Drug Facility (GDF),2017,109,10,1,1.0,0.6695621812973156,46.1
+77025,Pakistan,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,276,65,1,1.0,0.6411464807163181,22.5
+78371,Indonesia,South-East Asia,TB testing consumables/test kits,"PPM, through IDA",2017,110,-12,0,1.0,0.5456512875278878,31.6
+80303,Armenia,Europe,Rifampicin,IDA Foundation,2018,59,168,1,1.0,0.5342539075458834,31.8
+70242,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2017,19,0,0,1.0,0.6412576492703734,41.3
+71851,Indonesia,South-East Asia,Delamanid,IDA Foundation,2017,172,9,1,1.0,0.5931092380188145,20.6
+78518,Kazakhstan,Europe,Kanamycin,IDA Foundation,2018,13,1,1,1.0,0.582214472496685,26.1
+69015,Eswatini,Africa,TB molecular diagnostics,Direct from Mfg,2017,105,-11,0,1.0,0.6527315358455248,27.2
+69715,Gambia,Africa,Levofloxacin,IDA Foundation,2017,30,0,0,0.0,0.43701300625916684,32.2
+72729,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,281,58,1,1.0,0.6490608546421022,21.6
+73095,Côte d'Ivoire,Africa,Amikacin,IDA Foundation,2017,194,1,1,1.0,0.6567659672646369,20.5
+75094,Somalia,Eastern Mediterranean,Bedaquiline,Global Drug Facility (GDF),2017,144,-27,0,1.0,0.6191093535834523,30.9
+75815,Haiti,Americas,Pyrazinamide,Global Drug Facility (GDF),2017,277,32,1,1.0,0.6310056611738057,19.5
+75856,Kazakhstan,Europe,Cycloserine,Direct from Mfg,2018,56,0,0,1.0,0.5546766027410013,40.7
+78696,Senegal,Africa,Isoniazid,IDA Foundation,2018,126,0,0,1.0,0.6553400222735196,53.4
+80581,Uganda,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,31,229,1,1.0,0.6689337633408683,75.4
+69983,Azerbaijan,Europe,PAS Sodium,Direct from Mfg,2017,181,5,1,1.0,0.6263062827328133,15.6
+70273,Madagascar,Africa,Kanamycin,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5255927567126171,15.0
+71820,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.6488069360917742,25.3
+73210,Kyrgyzstan,Europe,Clofazimine,IDA Foundation,2017,149,29,1,1.0,0.7063615484395231,30.9
+73891,Bangladesh,South-East Asia,Isoniazid+Pyrazinamide+Rifampicin - FDC,Direct from Mfg,2017,212,1,1,1.0,0.6362067971644983,16.5
+74057,Morocco,Eastern Mediterranean,Levofloxacin,IDA Foundation,2017,24,1,1,1.0,0.7104162879978355,32.4
+74149,Myanmar,South-East Asia,Isoniazid,Global Drug Facility (GDF),2017,202,-23,0,1.0,0.5575018017585334,17.0
+75764,Haiti,Americas,Pyrazinamide,Global Drug Facility (GDF),2017,77,0,0,1.0,0.6630260922407625,32.7
+78187,Turkmenistan,Europe,Pyrazinamide,Direct from Mfg,2017,433,0,0,1.0,0.6226742985512708,15.7
+78509,Sudan,Eastern Mediterranean,Protionamide,Direct from Mfg,2018,103,40,1,1.0,0.6642554267447617,35.3
+80509,Guatemala,Americas,Rifampicin,Global Drug Facility (GDF),2018,14,0,0,1.0,0.6652741199419375,46.8
+71762,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2017,128,0,0,1.0,0.6404645258897318,31.5
+74056,Morocco,Eastern Mediterranean,Protionamide,IDA Foundation,2017,24,1,1,1.0,0.7104162879978355,32.4
+74696,Djibouti,Eastern Mediterranean,Amikacin,Global Drug Facility (GDF),2017,24,27,1,1.0,0.6375993909979499,31.9
+76880,Armenia,Europe,Levofloxacin,IDA Foundation,2017,157,24,1,1.0,0.5366776957259325,23.7
+80587,Uganda,Africa,Amikacin,Global Drug Facility (GDF),2017,93,123,1,1.0,0.6663820349755594,63.1
+71822,Romania,Europe,Protionamide,IDA Foundation,2017,173,9,1,1.0,0.64642194529352,25.7
+71924,Mongolia,Western Pacific,TB testing consumables/test kits,"PPM, through IDA",2017,187,1,1,1.0,0.614455568037005,19.1
+73170,Niger,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IMRES,2017,90,1,1,1.0,0.6687433836844588,32.7
+73186,Niger,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IMRES,2017,178,-98,0,1.0,0.6491689578931222,19.9
+74507,Mozambique,Africa,Isoniazid,IDA Foundation,2017,61,0,0,1.0,0.6751695801701711,50.3
+74724,Mozambique,Africa,Delamanid,IDA Foundation,2017,86,0,0,1.0,0.6667137062794795,31.6
+76152,India,South-East Asia,Linezolid,Direct from Mfg,2017,131,44,1,1.0,0.6754645312615211,43.5
+76866,Burundi,Africa,TB testing consumables/test kits,Other n/s,2018,49,-1,0,1.0,0.6428728649814324,35.6
+79427,Sudan,Eastern Mediterranean,Ethambutol,Direct from Mfg,2018,137,75,1,1.0,0.6696161100534329,40.9
+80593,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2018,175,-122,0,1.0,0.6022380525358703,20.2
+69132,Central African Republic,Africa,Kanamycin,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.656360661072329,41.7
+71909,Djibouti,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,65,-1,0,1.0,0.6298653525806889,30.1
+72643,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,69,108,1,1.0,0.7114525701924878,32.5
+74753,Mozambique,Africa,Clofazimine,IDA Foundation,2017,53,0,0,1.0,0.6634172451807285,31.6
+74803,Djibouti,Eastern Mediterranean,Clofazimine,Global Drug Facility (GDF),2017,40,38,1,1.0,0.6361939554648967,31.5
+79003,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,311,78,1,1.0,0.6436806579296986,22.5
+68900,Sudan,Eastern Mediterranean,Protionamide,Direct from Mfg,2017,36,28,1,1.0,0.6585704388274752,35.2
+69570,Azerbaijan,Europe,Levofloxacin,Direct from Mfg,2017,148,17,1,1.0,0.6766510694654269,44.5
+78506,Sudan,Eastern Mediterranean,Linezolid,Direct from Mfg,2018,103,40,1,1.0,0.6639796576185246,35.3
+79225,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2018,146,0,0,1.0,0.6518521709994037,28.2
+80319,Côte d'Ivoire,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2018,75,22,1,1.0,0.6765677351011844,46.8
+80409,Western Asia,Multi-country grant,Amikacin,IDA Foundation,2017,192,96,1,1.0,0.6326910086634161,20.5
+68917,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6488887375879691,31.5
+70277,Madagascar,Africa,Pyrazinamide,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5203056260316125,10.3
+70597,Gambia,Africa,Ethambutol,IDA Foundation,2017,27,0,0,0.0,0.43759440160800406,32.2
+70877,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,79,-1,0,1.0,0.6946880150647494,32.2
+71686,Romania,Europe,PAS Sodium,IDA Foundation,2017,164,9,1,1.0,0.6547269296326115,25.7
+73727,Kosovo,Europe,Cycloserine,IDA Foundation,2017,268,19,1,0.0,0.38708310050857697,-44.6
+73895,Bangladesh,South-East Asia,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,190,77,1,1.0,0.6465390706374397,16.5
+78250,Turkmenistan,Europe,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,163,1,1,1.0,0.6389313134696725,16.1
+79082,Uzbekistan,Europe,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,110,-27,0,1.0,0.6718731190714202,47.8
+79338,Pakistan,Eastern Mediterranean,PAS Sodium,Global Drug Facility (GDF),2017,143,117,1,1.0,0.6657284205787349,42.1
+79766,Bulgaria,Europe,Cycloserine,IDA Foundation,2018,40,0,0,0.0,0.39075788980315507,31.3
+80562,Malawi,Africa,Delamanid,Global Drug Facility (GDF),2018,164,-4,0,1.0,0.6354561480929963,20.1
+68653,Niger,Africa,Ethambutol+Isoniazid+Rifampicin - FDC,IMRES,2017,42,63,1,1.0,0.6654433865654267,32.4
+71768,Guinea-Bissau,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,57,138,1,1.0,0.6637146215898194,33.1
+73749,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,184,-116,0,1.0,0.5982931459219547,22.8
+73805,Not Defined,Multi-country grant,Clofazimine,Direct from Mfg,2017,0,57,1,1.0,0.6424289133838617,32.7
+74352,Azerbaijan,Europe,Clofazimine,Direct from Mfg,2017,294,4,1,1.0,0.6290995445219305,15.9
+76088,Bolivia (Plurinational State),Americas,Levofloxacin,IDA Foundation,2017,218,-2,0,1.0,0.648280449593188,21.2
+76674,Kyrgyzstan,Europe,Amikacin,IDA Foundation,2018,152,-37,0,1.0,0.7156614704350076,24.2
+78241,Myanmar,South-East Asia,Isoniazid,Global Drug Facility (GDF),2017,229,-73,0,1.0,0.5692721506545966,16.4
+70390,Ukraine,Europe,TB testing consumables/test kits,Direct from Mfg,2017,51,19,1,1.0,0.6469814476932565,32.7
+70850,Papua New Guinea,Western Pacific,Linezolid,Global Drug Facility (GDF),2017,24,6,1,1.0,0.6558066255347549,45.3
+72816,Burundi,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,30,-10,0,1.0,0.6533469980105369,34.3
+73232,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2017,52,13,1,1.0,0.66077743307628,28.1
+74226,Eritrea,Africa,Pyrazinamide,IDA Foundation,2017,117,50,1,1.0,0.6668918720971403,31.5
+74481,Cambodia,Western Pacific,Linezolid,IDA Foundation,2017,59,6,1,1.0,0.6899688393542077,35.0
+75811,Haiti,Americas,Cycloserine,Global Drug Facility (GDF),2017,277,32,1,1.0,0.629952677116725,19.5
+77527,Mozambique,Africa,Ethionamide,IDA Foundation,2017,122,162,1,1.0,0.6718731190714202,45.1
+77900,Benin,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,0,0,0,1.0,0.656013348194511,43.0
+79104,Uzbekistan,Europe,Protionamide,IDA Foundation,2017,107,69,1,1.0,0.670674406198123,44.4
+79866,Western Asia,Multi-country grant,Delamanid,IDA Foundation,2018,0,59,1,1.0,0.6498684120779239,31.5
+80563,Malawi,Africa,Ethambutol,Global Drug Facility (GDF),2018,164,-4,0,1.0,0.6354561480929963,20.1
+73393,Afghanistan,Eastern Mediterranean,Dawa-Plus 2.0,UNICEF Supply Division,2017,115,9,1,1.0,0.6645025944352769,47.2
+76553,Ethiopia,Africa,Linezolid,Global Drug Facility (GDF),2018,113,-56,0,1.0,0.6673379481514055,70.4
+77444,Viet Nam,Western Pacific,Cycloserine,Global Drug Facility (GDF),2017,153,179,1,1.0,0.6808911249464878,22.8
+77590,Kenya,Africa,Cycloserine,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6622891386471028,56.0
+77955,Not Defined,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2018,42,0,0,1.0,0.6375145281882276,38.9
+68417,Tajikistan,Europe,Capreomycin,Global Drug Facility (GDF),2017,61,5,1,1.0,0.6811562761527724,48.5
+70103,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,15,-1,0,1.0,0.6558066255347549,46.1
+71674,Guinea-Bissau,Africa,Ethambutol,Global Drug Facility (GDF),2017,135,5,1,1.0,0.6594836046879644,31.2
+73177,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,90,34,1,1.0,0.6729744005863137,44.9
+73750,Eswatini,Africa,TB testing consumables/test kits,Direct from Mfg,2017,184,-116,0,1.0,0.5948396924685011,17.7
+77611,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,178,125,1,1.0,0.6488190384901105,18.6
+78504,Sudan,Eastern Mediterranean,Cycloserine,Direct from Mfg,2018,103,40,1,1.0,0.665385093151578,35.3
+79015,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2018,21,0,0,1.0,0.653372692663768,44.6
+79404,Armenia,Europe,Isoniazid,IDA Foundation,2018,34,69,1,1.0,0.5297246693868429,31.6
+79856,Western Asia,Multi-country grant,Isoniazid,IDA Foundation,2018,100,100,1,1.0,0.6605958295887718,32.3
+70586,Gambia,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,37,0,0,0.0,0.4458255403836432,31.5
+71815,Romania,Europe,Cycloserine,IDA Foundation,2017,173,9,1,1.0,0.653034857778664,25.7
+75034,Kyrgyzstan,Europe,Moxifloxacin,IDA Foundation,2017,180,61,1,1.0,0.6814206989560506,22.5
+77758,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,95,52,1,1.0,0.6674585127683756,56.8
+78416,Bangladesh,South-East Asia,Protionamide,IDA Foundation,2017,178,-2,0,1.0,0.6727870380533099,21.4
+78532,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,218,0,0,1.0,0.6223940641095641,18.2
+80339,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,151,-42,0,1.0,0.6071824328412236,30.9
+69858,Romania,Europe,TB molecular diagnostics,IDA Foundation,2017,72,3,1,1.0,0.651739403711483,29.7
+73652,Nigeria,Africa,Cycloserine,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6649133344631166,42.6
+75286,Moldova,Europe,Linezolid,IDA Foundation,2017,178,74,1,1.0,0.6578705114473594,21.7
+76468,Ethiopia,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,170,-32,0,1.0,0.6550501611919309,32.6
+77592,Kenya,Africa,Isoniazid,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6580581217452478,40.4
+79292,Pakistan,Eastern Mediterranean,Amikacin,Global Drug Facility (GDF),2017,169,78,1,1.0,0.6550479032687824,23.0
+71678,Moldova,Europe,Pyrazinamide,IDA Foundation,2017,151,65,1,1.0,0.6662694279471327,30.8
+71782,Guinea-Bissau,Africa,Cycloserine,IDA Foundation,2017,96,2,1,1.0,0.6629808203870261,31.6
+73661,Nigeria,Africa,Capreomycin,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6635078989300632,43.7
+77016,Indonesia,South-East Asia,Capreomycin,IDA Foundation,2018,93,0,0,1.0,0.594449185192384,45.8
+77519,Bangladesh,South-East Asia,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,295,45,1,1.0,0.6593417450374761,21.5
+78467,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,131,0,0,1.0,0.6415509647962663,31.2
+73231,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2017,46,-8,0,1.0,0.6583924422780257,27.3
+77641,Malawi,Africa,Delamanid,Global Drug Facility (GDF),2017,180,-5,0,1.0,0.6390689531319428,20.4
+79009,Not Defined,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2018,31,0,0,1.0,0.6260331386101892,37.3
+80503,Uganda,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,55,148,1,1.0,0.6734324733331978,80.7
+74404,Kazakhstan,Europe,Isoniazid+Pyrazinamide+Rifampicin - FDC,IDA Foundation,2017,66,0,0,1.0,0.5966206391247543,26.7
+78246,Turkmenistan,Europe,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Direct from Mfg,2018,163,3,1,1.0,0.6376327615779527,16.1
+78784,Americas,Multi-country grant,TB molecular diagnostics,Global Drug Facility (GDF),2017,66,0,0,1.0,0.6502314624169176,28.7
+79897,Western Asia,Multi-country grant,Isoniazid+Rifampicin - FDC,IDA Foundation,2017,79,8,1,1.0,0.6688283800945223,32.9
+80378,Philippines,Western Pacific,Clofazimine,Direct from Mfg,2018,40,0,0,1.0,0.6649326794494381,41.5
+70268,Madagascar,Africa,Cycloserine,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5258001821406083,15.0
+73736,Pakistan,Eastern Mediterranean,Isoniazid,Global Drug Facility (GDF),2017,148,59,1,1.0,0.6637146215898194,39.3
+74358,Azerbaijan,Europe,Cycloserine,Direct from Mfg,2017,174,2,1,1.0,0.6469841326886812,17.4
+76736,Burkina Faso,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,156,139,1,1.0,0.6518521709994037,21.8
+77468,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2018,57,6,1,1.0,0.652156688832994,27.7
+79333,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,367,88,1,1.0,0.6436806579296986,22.1
+79563,Kyrgyzstan,Europe,TB molecular diagnostics,Other n/s,2018,163,18,1,1.0,0.6391544887231594,19.6
+80407,Western Asia,Multi-country grant,Pyrazinamide,IDA Foundation,2017,192,3,1,1.0,0.636128983518751,20.5
+80539,Malawi,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,143,1,1,1.0,0.6508752312384167,41.4
+70272,Madagascar,Africa,Isoniazid,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5170169440726438,10.2
+70936,Sudan,Eastern Mediterranean,Ethambutol+Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,107,35,1,1.0,0.6673001657216596,47.6
+75153,Eritrea,Africa,Isoniazid+Pyrazinamide+Rifampicin - FDC,Direct from Mfg,2017,96,190,1,1.0,0.6651981127263848,31.6
+76300,India,South-East Asia,Moxifloxacin,Direct from Mfg,2017,99,70,1,1.0,0.6651322317922641,40.8
+77615,Malawi,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2018,136,-78,0,1.0,0.6550656897465057,42.4
+78185,Turkmenistan,Europe,Cycloserine,Direct from Mfg,2017,433,0,0,1.0,0.62162131449419,15.7
+78700,Senegal,Africa,Protionamide,IDA Foundation,2018,126,0,0,1.0,0.6641374805594459,49.1
+69133,Central African Republic,Africa,Ethambutol,Global Drug Facility (GDF),2017,34,-6,0,1.0,0.6561836075689323,32.2
+71871,Mozambique,Africa,Cycloserine,IDA Foundation,2017,46,36,1,1.0,0.666025559363924,47.5
+72656,Kyrgyzstan,Europe,Linezolid,IDA Foundation,2017,88,47,1,1.0,0.6923030242664953,31.8
+73823,Madagascar,Africa,Ethambutol,Global Drug Facility (GDF),2017,74,-5,0,1.0,0.5171957495947344,12.4
+73826,Bulgaria,Europe,Capreomycin,IDA Foundation,2017,0,0,0,0.0,0.4020312438050691,43.7
+74340,Rwanda,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,91,22,1,1.0,0.6669063534457147,44.5
+77993,Turkmenistan,Europe,Pyrazinamide,IDA Foundation,2017,94,65,1,1.0,0.6699513488704596,33.0
+78008,Turkmenistan,Europe,Kanamycin,IDA Foundation,2017,107,72,1,1.0,0.6717951096421608,32.2
+79276,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,196,0,0,1.0,0.6026633929868274,19.7
+71774,Guinea-Bissau,Africa,Isoniazid,Global Drug Facility (GDF),2017,38,3,1,1.0,0.6545628989864462,32.2
+71786,Guinea-Bissau,Africa,Pyrazinamide,IDA Foundation,2017,96,2,1,1.0,0.6622638029652544,32.3
+76785,Mali,Africa,Delamanid,IDA Foundation,2017,384,-363,0,1.0,0.6349747805791176,19.9
+76858,Korea (Democratic Peoples Republic),South-East Asia,Cycloserine,IDA Foundation,2017,111,147,1,1.0,0.666025559363924,48.4
+76967,Burundi,Africa,TB molecular diagnostics,Other n/s,2018,39,4,1,1.0,0.6546913681923436,30.4
+77579,Kenya,Africa,Pyrazinamide,Global Drug Facility (GDF),2018,34,55,1,1.0,0.6578515809454148,39.4
+72172,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,73,3,1,1.0,0.6338786769266163,31.8
+73804,Not Defined,Multi-country grant,Bedaquiline,Direct from Mfg,2017,0,57,1,1.0,0.6314231724979804,31.3
+73849,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.3932825153804605,31.7
+75790,Tajikistan,Europe,Cycloserine,Global Drug Facility (GDF),2017,238,50,1,1.0,0.6502978664782414,20.2
+77026,Pakistan,Eastern Mediterranean,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,276,65,1,1.0,0.6436806579296986,22.4
+78702,Senegal,Africa,Pyrazinamide,IDA Foundation,2018,126,0,0,1.0,0.6658054539359284,53.4
+80338,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,151,-42,0,1.0,0.6071824328412236,30.9
+80411,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2017,192,96,1,1.0,0.6326910086634161,20.5
+80615,Guinea,Africa,TB molecular diagnostics,Direct from Mfg,2018,53,-4,0,1.0,0.6529111565694691,42.7
+68658,Niger,Africa,Isoniazid+Rifampicin - FDC,IMRES,2017,42,63,1,1.0,0.6654433865654267,32.4
+71772,Guinea-Bissau,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,78,99,1,1.0,0.6637146215898194,44.9
+72467,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6207137358756399,19.0
+72468,Belarus,Europe,TB molecular diagnostics,Global Drug Facility (GDF),2017,191,0,0,1.0,0.6207137358756399,19.0
+77601,Kenya,Africa,Dawa-Plus 2.0,Direct from Mfg,2017,95,101,1,1.0,0.6674585127683756,56.8
+78194,Niger,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Other n/s,2018,34,59,1,1.0,0.6696744034672817,34.6
+80535,Djibouti,Eastern Mediterranean,Protionamide,Global Drug Facility (GDF),2018,57,26,1,1.0,0.6430861652266251,31.6
+68416,Tajikistan,Europe,Amikacin,Global Drug Facility (GDF),2017,61,5,1,1.0,0.6821597741272378,33.1
+71113,Tajikistan,Europe,Amikacin,Global Drug Facility (GDF),2017,119,10,1,1.0,0.6745257958226133,31.4
+73778,Not Defined,Multi-country grant,Bedaquiline,Direct from Mfg,2017,0,27,1,1.0,0.6314231724979804,31.3
+74386,Mozambique,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,IDA Foundation,2017,49,17,1,1.0,0.666025559363924,50.0
+75186,Oceania,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2017,31,2,1,1.0,0.6540099655162108,27.5
+75562,Bolivia (Plurinational State),Americas,Cycloserine,IDA Foundation,2017,218,-2,0,1.0,0.653203721159519,21.2
+76621,Chad,Africa,Protionamide,Global Drug Facility (GDF),2017,108,36,1,1.0,0.6559689474828938,31.6
+76634,Kazakhstan,Europe,TB molecular diagnostics,Direct from Mfg,2017,186,-1,0,0.0,0.49953916208850035,13.4
+77740,Myanmar,South-East Asia,TB molecular diagnostics,Direct from Mfg,2018,318,-259,0,1.0,0.5382400642501171,15.7
+73690,Nigeria,Africa,Ethambutol,Global Drug Facility (GDF),2017,201,72,1,1.0,0.6396726263057597,19.8
+74193,Tanzania (United Republic),Africa,Isoniazid,Global Drug Facility (GDF),2017,137,-20,0,1.0,0.6378215285321502,45.2
+77485,Myanmar,South-East Asia,TB testing consumables/test kits,Direct from Mfg,2018,66,-29,0,1.0,0.6340515736392933,30.8
+78359,Togo,Africa,TB testing consumables/test kits,"PPM, through IDA",2017,125,5,1,1.0,0.6172516429087936,31.5
+74393,Kazakhstan,Europe,Ethambutol,IDA Foundation,2017,52,4,1,1.0,0.5765592548933636,26.7
+78538,Mongolia,Western Pacific,TB molecular diagnostics,"PPM, through IDA",2017,252,24,1,1.0,0.6223940641095641,18.4
+79505,Armenia,Europe,Capreomycin,IDA Foundation,2017,338,6,1,1.0,0.583612506723824,21.1
+79548,Philippines,Western Pacific,Isoniazid,Direct from Mfg,2018,64,0,0,1.0,0.6718248892111667,45.4
+68897,Sudan,Eastern Mediterranean,Levofloxacin,Direct from Mfg,2017,36,28,1,1.0,0.6663161129344009,50.3
+70013,Bhutan,South-East Asia,Linezolid,Global Drug Facility (GDF),2017,35,-7,0,1.0,0.654778172035879,31.5
+70275,Madagascar,Africa,Protionamide,Global Drug Facility (GDF),2017,126,13,1,1.0,0.5303403867544071,10.4
+73209,Kyrgyzstan,Europe,PAS Sodium,IDA Foundation,2017,149,29,1,1.0,0.7132508380315696,30.9
+73788,Not Defined,Multi-country grant,Pyrazinamide,Direct from Mfg,2017,0,44,1,1.0,0.6545714055370652,44.8
+74063,Zimbabwe,Africa,Levofloxacin,Global Drug Facility (GDF),2017,0,0,0,1.0,0.6810809022713319,32.1
+74159,Myanmar,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,229,-17,0,1.0,0.5754468503885011,16.5
+77575,Kenya,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,13,9,1,1.0,0.6491041540178298,39.4
+79143,Moldova,Europe,TB testing consumables/test kits,Direct from Mfg,2018,48,-4,0,1.0,0.6216494709391334,31.6
+70245,Not Defined,Multi-country grant,Capreomycin,Direct from Mfg,2017,16,0,0,1.0,0.650707739558921,44.3
+70247,Not Defined,Multi-country grant,PAS Sodium,Direct from Mfg,2017,13,0,0,1.0,0.6285839350080096,31.5
+71688,Romania,Europe,Levofloxacin,IDA Foundation,2017,164,9,1,1.0,0.6554198485769182,25.5
+71727,Moldova,Europe,TB molecular diagnostics,Direct from Mfg,2017,74,2,1,1.0,0.660954238337282,28.1
+73912,Bangladesh,South-East Asia,Protionamide,Direct from Mfg,2017,204,97,1,1.0,0.6383146137944646,16.0
+74192,Tanzania (United Republic),Africa,Isoniazid,Global Drug Facility (GDF),2017,137,-20,0,1.0,0.6378215285321502,45.2
+76436,Ethiopia,Africa,Clofazimine,Global Drug Facility (GDF),2017,35,106,1,1.0,0.658438954633732,77.5
+76441,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6638686844088842,101.1
+76742,Burkina Faso,Africa,Bedaquiline,Global Drug Facility (GDF),2017,34,46,1,1.0,0.6531574634533928,31.5
+77596,Kenya,Africa,Delamanid,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6550319776297083,39.6
+77902,Benin,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2018,0,0,0,1.0,0.6517823312926561,32.2
+80533,Djibouti,Eastern Mediterranean,Ethambutol,Global Drug Facility (GDF),2018,57,26,1,1.0,0.6496619992260836,31.8
+80555,Malawi,Africa,PAS Sodium,Global Drug Facility (GDF),2018,164,-122,0,1.0,0.6404081397671164,20.1
+71726,Morocco,Eastern Mediterranean,Levofloxacin,IDA Foundation,2017,9,50,1,1.0,0.7011565090013411,31.9
+73129,Sudan,Eastern Mediterranean,Isoniazid,Direct from Mfg,2017,239,40,1,1.0,0.6279890712554685,15.4
+73206,Kyrgyzstan,Europe,PAS Sodium,IDA Foundation,2017,149,29,1,1.0,0.7162955770084676,41.9
+74188,Tanzania (United Republic),Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2017,81,15,1,1.0,0.6352146909253125,48.6
+77474,Mozambique,Africa,Isoniazid,IDA Foundation,2017,155,0,0,1.0,0.666443389296268,24.6
+70231,Not Defined,Multi-country grant,Moxifloxacin,Direct from Mfg,2017,18,0,0,1.0,0.6521131750919744,45.2
+71917,Pakistan,Eastern Mediterranean,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,168,45,1,1.0,0.6548067094082148,23.3
+72160,Mali,Africa,TB molecular diagnostics,Global Drug Facility (GDF),2017,9,2,1,1.0,0.6385859728480793,29.1
+73092,Côte d'Ivoire,Africa,Clofazimine,IDA Foundation,2017,194,1,1,1.0,0.6546357094627373,20.5
+74167,Myanmar,South-East Asia,Levofloxacin,Global Drug Facility (GDF),2017,229,-82,0,1.0,0.5659206687908659,16.2
+76637,Gambia,Africa,Streptomycin,IDA Foundation,2017,6,0,0,0.0,0.4552052627155654,31.5
+79108,Uzbekistan,Europe,Bedaquiline,IDA Foundation,2017,107,69,1,1.0,0.6650379537632146,32.1
+71738,South Africa,Africa,Clofazimine,Direct from Mfg,2017,0,34,1,1.0,0.6558066255347549,44.0
+72177,Mali,Africa,TB testing consumables/test kits,Global Drug Facility (GDF),2017,70,-3,0,1.0,0.6484355706356628,31.8
+73179,Niger,Africa,Streptomycin,IMRES,2017,365,-212,0,1.0,0.6453978137838176,18.6
+73245,Sao Tome and Principe,Africa,TB molecular diagnostics,Other n/s,2017,4,33,1,1.0,0.6466480317222085,27.8
+74165,Myanmar,South-East Asia,Ethambutol+Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,229,-82,0,1.0,0.5754468503885011,16.2
+77479,Mozambique,Africa,Levofloxacin,IDA Foundation,2017,331,113,1,1.0,0.638558484250669,20.7
+80009,Georgia,Europe,TB testing consumables/test kits,Direct from Mfg,2018,152,2,1,1.0,0.6261768577154186,21.1
+71737,South Sudan,Africa,Isoniazid+Rifampicin - FDC,Direct from Mfg,2017,167,9,1,1.0,0.6448684246517982,18.0
+75280,Moldova,Europe,Imipenem+Cilastatin inj,IDA Foundation,2017,304,73,1,1.0,0.6218816172822106,20.7
+75855,Kazakhstan,Europe,Capreomycin,Direct from Mfg,2018,56,0,0,1.0,0.5602670356331824,40.8
+78468,Belarus,Europe,TB testing consumables/test kits,Global Drug Facility (GDF),2018,131,0,0,1.0,0.6404645258897318,31.2
+79099,Uzbekistan,Europe,Capreomycin,IDA Foundation,2017,107,69,1,1.0,0.6704676835383668,46.9
+79882,Western Asia,Multi-country grant,PAS Sodium,IDA Foundation,2017,92,-2,0,1.0,0.6622879014427193,31.8
+80412,Western Asia,Multi-country grant,Ethionamide,IDA Foundation,2017,192,96,1,1.0,0.6326910086634161,20.5
+80592,Malawi,Africa,TB testing consumables/test kits,"PPM, through IDA",2018,175,-122,0,1.0,0.606171399502004,20.2
+70129,Indonesia,South-East Asia,Isoniazid,IDA Foundation,2017,150,0,0,1.0,0.5820449988463879,30.8
+72440,Pakistan,Eastern Mediterranean,Streptomycin,Global Drug Facility (GDF),2017,163,94,1,1.0,0.6676288674322772,21.4
+73733,Kosovo,Europe,Pyrazinamide,IDA Foundation,2017,268,19,1,0.0,0.3901971880089347,-42.8
+76434,Ethiopia,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,35,106,1,1.0,0.6622293809650396,77.5
+76860,Korea (Democratic Peoples Republic),South-East Asia,Levofloxacin,IDA Foundation,2017,111,147,1,1.0,0.666025559363924,52.2
+79980,Kazakhstan,Europe,Cycloserine,IDA Foundation,2018,18,0,0,1.0,0.5888772452568208,26.8
+74867,Benin,Africa,TB molecular diagnostics,Centrale d'Achat des Médicaments Essentiels Génériques (CAMEG),2017,318,0,0,1.0,0.6231028134573576,19.6
+76079,Bolivia (Plurinational State),Americas,Pyrazinamide,IDA Foundation,2017,118,-13,0,1.0,0.6714078237715014,31.5
+77639,Malawi,Africa,Clofazimine,Global Drug Facility (GDF),2017,180,-5,0,1.0,0.6390689531319428,20.4
+68925,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6488887375879691,33.2
+73654,Nigeria,Africa,Kanamycin,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6608593710646584,44.3
+73904,Bangladesh,South-East Asia,Clofazimine,Direct from Mfg,2017,204,97,1,1.0,0.6449275262796087,16.0
+74072,Zimbabwe,Africa,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,57,0,0,1.0,0.6841209977877772,50.9
+74732,Mozambique,Africa,Pyrazinamide,IDA Foundation,2017,86,0,0,1.0,0.6714078237715014,32.3
+76443,Ethiopia,Africa,Capreomycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6568182460512458,77.5
+77159,Moldova,Europe,Ethionamide,IDA Foundation,2018,112,42,1,1.0,0.6707069856488206,42.4
+77966,Angola,Africa,Kanamycin,IDA Foundation,2017,79,51,1,1.0,0.667819155672962,47.1
+73660,Nigeria,Africa,Protionamide,Global Drug Facility (GDF),2017,146,24,1,1.0,0.6649133344631166,42.6
+78683,Guatemala,Americas,Cycloserine,Global Drug Facility (GDF),2018,0,20,1,1.0,0.656013348194511,43.4
+79919,Philippines,Western Pacific,Ethambutol,Direct from Mfg,2018,66,0,0,1.0,0.6718248892111667,44.4
+80321,Côte d'Ivoire,Africa,Ethambutol,IDA Foundation,2018,236,1,1,1.0,0.6420447157308692,20.3
+75840,Zimbabwe,Africa,Cycloserine,Global Drug Facility (GDF),2017,42,0,0,1.0,0.6841256412482298,48.5
+76739,Burkina Faso,Africa,Ethambutol,Global Drug Facility (GDF),2017,156,36,1,1.0,0.6594836046879644,22.8
+77950,Angola,Africa,Ethambutol,IDA Foundation,2017,155,36,1,1.0,0.6486624679713725,23.9
+71011,Senegal,Africa,Kanamycin,IDA Foundation,2017,95,17,1,1.0,0.6615753848539727,48.3
+76086,Bolivia (Plurinational State),Americas,Kanamycin,IDA Foundation,2017,218,-2,0,1.0,0.648280449593188,21.2
+76454,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,38,37,1,1.0,0.6600214436701821,96.9
+79438,Sudan,Eastern Mediterranean,Isoniazid,Direct from Mfg,2018,138,8,1,1.0,0.6696161100534329,41.2
+75181,Oceania,Multi-country grant,TB molecular diagnostics,Direct from Mfg,2017,90,-23,0,1.0,0.6542414658663831,27.7
+77589,Kenya,Africa,Clofazimine,Global Drug Facility (GDF),2018,32,15,1,1.0,0.6608837031140494,53.6
+77618,Malawi,Africa,Ethambutol+Isoniazid+Pyrazinamide+Rifampicin (RHZE)- FDC,Global Drug Facility (GDF),2018,129,-43,0,1.0,0.6550656897465057,41.2
+78410,Bangladesh,South-East Asia,Ethambutol,IDA Foundation,2017,178,-2,0,1.0,0.664221765683728,20.9
+78695,Senegal,Africa,Ethambutol,IDA Foundation,2018,126,0,0,1.0,0.6625167719769598,53.9
+68918,Sudan,Eastern Mediterranean,TB molecular diagnostics,Direct from Mfg,2017,35,33,1,1.0,0.6488887375879691,31.5
+72640,Kyrgyzstan,Europe,Isoniazid,IDA Foundation,2017,130,16,1,1.0,0.713837560990742,31.1
+73814,Tajikistan,Europe,Isoniazid,Global Drug Facility (GDF),2017,77,1,1,1.0,0.672199146625181,32.5
+75778,Azerbaijan,Europe,Imipenem+Cilastatin inj,Direct from Mfg,2017,253,1,1,1.0,0.6107921723411365,16.7
+77524,Bangladesh,South-East Asia,Linezolid,IDA Foundation,2017,281,35,1,1.0,0.6694067116806652,20.3
+79901,Western Asia,Multi-country grant,Pyrazinamide,IDA Foundation,2017,97,78,1,1.0,0.6681113626727505,32.2
+80589,Uganda,Africa,Isoniazid,Global Drug Facility (GDF),2017,93,123,1,1.0,0.6680027435580455,59.5
+73729,Kosovo,Europe,Levofloxacin,IDA Foundation,2017,268,19,1,0.0,0.3884271865300823,-45.4
+73801,Tajikistan,Europe,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,77,1,1,1.0,0.6767099877635713,32.9
+74546,South Sudan,Africa,Clofazimine,Direct from Mfg,2017,87,3,1,1.0,0.6645677281937723,31.6
+76107,India,South-East Asia,Capreomycin,Direct from Mfg,2017,126,56,1,1.0,0.6714588318807807,39.2
+77469,Ukraine,Europe,TB molecular diagnostics,Direct from Mfg,2018,55,-1,0,1.0,0.6502821746566785,27.6
+80481,Western Asia,Multi-country grant,Isoniazid,IDA Foundation,2018,142,66,1,1.0,0.6679000735402395,44.7
+74024,Zimbabwe,Africa,Levofloxacin,Global Drug Facility (GDF),2017,42,0,0,1.0,0.6810809022713319,32.1
+79878,Western Asia,Multi-country grant,Clofazimine,IDA Foundation,2017,92,-2,0,1.0,0.6575696854732324,31.8
+72812,Burundi,Africa,Moxifloxacin,Global Drug Facility (GDF),2017,160,-20,0,1.0,0.6684777927427805,24.3
+74157,Myanmar,South-East Asia,Isoniazid,Global Drug Facility (GDF),2017,202,-102,0,1.0,0.5575018017585334,17.0
+74161,Myanmar,South-East Asia,Ethambutol,Global Drug Facility (GDF),2017,229,-45,0,1.0,0.5754468503885011,16.5
+74736,Mozambique,Africa,Isoniazid,IDA Foundation,2017,58,0,0,1.0,0.666443389296268,32.3
+76466,Ethiopia,Africa,Kanamycin,Global Drug Facility (GDF),2017,178,20,1,1.0,0.6518271538201216,33.0
+77158,Moldova,Europe,Cycloserine,IDA Foundation,2018,112,42,1,1.0,0.6707069856488206,44.9
+78788,Americas,Multi-country grant,TB molecular diagnostics,Global Drug Facility (GDF),2017,150,0,0,1.0,0.6502314624169176,27.6
+79931,Western Asia,Multi-country grant,Cycloserine,IDA Foundation,2018,113,-8,0,1.0,0.6697398503950189,31.5
+69666,Gambia,Africa,Amikacin,IDA Foundation,2017,10,0,0,0.0,0.43851034988386606,31.9
+74038,Bulgaria,Europe,TB testing consumables/test kits,Other n/s,2017,0,0,0,0.0,0.39703297367717283,31.5
+74478,Cambodia,Western Pacific,Clofazimine,IDA Foundation,2017,59,6,1,1.0,0.6910552782607423,35.0
+75777,Haiti,Americas,Isoniazid+Rifampicin - FDC,Global Drug Facility (GDF),2017,277,15,1,1.0,0.6311513899900221,20.7
+75813,Haiti,Americas,Levofloxacin,Global Drug Facility (GDF),2017,277,32,1,1.0,0.629952677116725,19.7

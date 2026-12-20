@@ -1,0 +1,7 @@
+task,model,rmse,mae,r2,accuracy,f1,auc
+delay_days,Baseline (always predict train median),56.633,33.092,-0.018,,,
+delay_days,Linear Regression,56.262,37.865,-0.004,,,
+delay_days,Random Forest Regressor,56.735,38.962,-0.021,,,
+is_late,Baseline (always predict majority class),,,,0.606,0.458,0.5
+is_late,Logistic Regression,,,,0.668,0.652,0.672
+is_late,Random Forest Classifier,,,,0.64,0.54,0.665

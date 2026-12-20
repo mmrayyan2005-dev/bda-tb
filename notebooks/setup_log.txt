@@ -2,3 +2,4 @@ HDFS running, /tb/raw created
 Step 2: Global Fund file cleaned with Spark, TB rows kept, saved to HDFS /tb/clean
 Step 3: EDA with Spark SQL, 6 charts and 8 result tables saved in outputs/
 Step 4: models trained (time split train<=2016, test 2017-2018); results in outputs/tables
+Step 5: tables tv_clean and tb_predictions loaded to bigquery, 3 queries run 

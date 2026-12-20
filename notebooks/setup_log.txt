@@ -1,1 +1,2 @@
 HDFS running, /tb/raw created
+Step 2: Global Fund file cleaned with Spark, TB rows kept, saved to HDFS /tb/clean
